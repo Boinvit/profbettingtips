@@ -916,27 +916,27 @@
   },
   {
    "team": "Inter",
-   "elo": 1904,
-   "att": 1.83,
-   "def": 1
+   "elo": 1907,
+   "att": 1.88,
+   "def": 0.94
   },
   {
    "team": "Paris SG",
    "elo": 1894,
-   "att": 1.57,
+   "att": 1.56,
    "def": 0.69
-  },
-  {
-   "team": "Real Madrid",
-   "elo": 1892,
-   "att": 1.94,
-   "def": 0.63
   },
   {
    "team": "Porto",
    "elo": 1890,
    "att": 1.62,
    "def": 0.48
+  },
+  {
+   "team": "Real Madrid",
+   "elo": 1876,
+   "att": 1.87,
+   "def": 0.68
   },
   {
    "team": "Sp Lisbon",
@@ -1053,6 +1053,6 @@
    "def": 0.83
   }
  ],
- "matches": 90491,
- "updated": "2026-11-28T21:44:01.301Z"
+ "matches": 90506,
+ "updated": "2026-11-28T23:38:59.531Z"
 }
