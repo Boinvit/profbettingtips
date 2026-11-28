@@ -1,15 +1,10 @@
 {
- "updated": "2026-11-28T15:27:10.704Z",
+ "updated": "2026-11-28T21:44:01.301Z",
  "health": [
-  {
-   "source": "football-data.co.uk",
-   "ok": true,
-   "detail": "40 files ok, 0 failed; 4813 results, 261 fixtures"
-  },
   {
    "source": "football-data.org",
    "ok": true,
-   "detail": "25 results, 132 fixtures"
+   "detail": "51 results, 114 fixtures"
   },
   {
    "source": "API-Football",
@@ -19,12 +14,12 @@
   {
    "source": "OpenLigaDB",
    "ok": true,
-   "detail": "91 results, 18 fixtures (German Bundesliga)"
+   "detail": "96 results, 18 fixtures (German Bundesliga)"
   },
   {
    "source": "ESPN",
    "ok": true,
-   "detail": "281 upcoming fixtures; 11 of 41 overdue settled (6 by fuzzy names); 21/21 days read; names to alias: Olympiacos | Egnatia | Cong An Ha Noi | Jong PSV | Lye Town | TSV Eintracht Braunschweig | Comunicaciones | Coquimbo Unido | FC Den Bosch | Montevideo Wanderers | Central Español Fútbol Club | OL Lyonnes"
+   "detail": "240 upcoming fixtures; 91 of 131 overdue settled (20 by fuzzy names); 21/21 days read; names to alias: Stade Sotteville | Johnstone Burgh FC | Inverness Caledonian Thistle | Airdrieonians | Amed SFK | Asteras Tripoli | Olympiacos | Egnatia | Cong An Ha Noi | Jong PSV | Durham | Madrid CFF"
   },
   {
    "source": "openfootball",
@@ -32,14 +27,9 @@
    "detail": "264 results, 107 fixtures next 14d"
   },
   {
-   "source": "The Odds API",
+   "source": "Run mode",
    "ok": true,
-   "detail": "59 events fetched, 8 with 1X2 odds"
-  },
-  {
-   "source": "ClubElo",
-   "ok": false,
-   "detail": "fetch failed"
+   "detail": "results-only: football-data.co.uk, The Odds API and ClubElo skipped this run"
   },
   {
    "source": "SportPesa",
@@ -49,7 +39,7 @@
   {
    "source": "Google News RSS",
    "ok": true,
-   "detail": "73 teams fetched, 0 failed"
+   "detail": "327 teams fetched, 3 failed"
   }
  ],
  "unmatchedListed": [

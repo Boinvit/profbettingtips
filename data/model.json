@@ -10,7 +10,7 @@
   "temp": 1,
   "wOdds": 0.9749
  },
- "tunedOn": 90391,
+ "tunedOn": 90491,
  "history": [
   {
    "at": "2026-10-28T18:17:44.491Z",
@@ -875,14 +875,38 @@
     "temp": 1,
     "wOdds": 0.9749
    }
+  },
+  {
+   "at": "2026-11-28T21:44:01.301Z",
+   "n": 90491,
+   "adopted": false,
+   "v": 3,
+   "logloss": [
+    1.0134,
+    1.0134
+   ],
+   "acc": [
+    0.4952,
+    0.4952
+   ],
+   "params": {
+    "k": 17.375,
+    "homeAdv": 77.5,
+    "eloScale": 654.1667,
+    "wAD": 0.25,
+    "adAlpha": 0.0587,
+    "drawBoost": 0.1,
+    "temp": 1,
+    "wOdds": 0.9749
+   }
   }
  ],
  "top": [
   {
    "team": "Bayern Munich",
-   "elo": 1940,
-   "att": 1.81,
-   "def": 0.65
+   "elo": 1927,
+   "att": 1.61,
+   "def": 0.57
   },
   {
    "team": "Barcelona",
@@ -897,16 +921,16 @@
    "def": 1
   },
   {
+   "team": "Paris SG",
+   "elo": 1894,
+   "att": 1.57,
+   "def": 0.69
+  },
+  {
    "team": "Real Madrid",
    "elo": 1892,
    "att": 1.94,
    "def": 0.63
-  },
-  {
-   "team": "Paris SG",
-   "elo": 1891,
-   "att": 1.57,
-   "def": 0.73
   },
   {
    "team": "Porto",
@@ -939,16 +963,16 @@
    "def": 0.77
   },
   {
+   "team": "PSV Eindhoven",
+   "elo": 1844,
+   "att": 1.61,
+   "def": 0.79
+  },
+  {
    "team": "Roma",
    "elo": 1844,
    "att": 1.89,
    "def": 0.83
-  },
-  {
-   "team": "PSV Eindhoven",
-   "elo": 1842,
-   "att": 1.57,
-   "def": 0.84
   },
   {
    "team": "St. Gilloise",
@@ -963,16 +987,16 @@
    "def": 0.62
   },
   {
-   "team": "Rangers",
-   "elo": 1838,
-   "att": 1.49,
-   "def": 0.78
-  },
-  {
    "team": "Club Brugge",
    "elo": 1832,
    "att": 1.77,
    "def": 0.76
+  },
+  {
+   "team": "Bodo/Glimt",
+   "elo": 1827,
+   "att": 1.56,
+   "def": 0.52
   },
   {
    "team": "Olympiakos",
@@ -981,10 +1005,10 @@
    "def": 0.54
   },
   {
-   "team": "Bodo/Glimt",
+   "team": "Zenit",
    "elo": 1824,
-   "att": 1.49,
-   "def": 0.56
+   "att": 1.62,
+   "def": 0.52
   },
   {
    "team": "Dortmund",
@@ -993,10 +1017,10 @@
    "def": 0.54
   },
   {
-   "team": "Zenit",
-   "elo": 1812,
-   "att": 1.52,
-   "def": 0.5
+   "team": "Rangers",
+   "elo": 1823,
+   "att": 1.43,
+   "def": 0.85
   },
   {
    "team": "Man City",
@@ -1029,6 +1053,6 @@
    "def": 0.83
   }
  ],
- "matches": 90391,
- "updated": "2026-11-28T15:27:10.704Z"
+ "matches": 90491,
+ "updated": "2026-11-28T21:44:01.301Z"
 }
