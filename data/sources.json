@@ -1,15 +1,10 @@
 {
- "updated": "2026-11-29T07:17:33.152Z",
+ "updated": "2026-11-29T11:50:28.354Z",
  "health": [
-  {
-   "source": "football-data.co.uk",
-   "ok": true,
-   "detail": "40 files ok, 0 failed; 4813 results, 261 fixtures"
-  },
   {
    "source": "football-data.org",
    "ok": true,
-   "detail": "48 results, 135 fixtures"
+   "detail": "48 results, 133 fixtures"
   },
   {
    "source": "API-Football",
@@ -24,7 +19,7 @@
   {
    "source": "ESPN",
    "ok": true,
-   "detail": "334 upcoming fixtures; 5 of 48 overdue settled (1 by fuzzy names); 22/22 days read; names to alias: Carolina Ascent FC | Johnstone Burgh FC | Inverness Caledonian Thistle | Universidad Católica (Quito) | CD FAS | Millonarios | Real Oruro | Olympiacos | Egnatia | Once Caldas | Tampa Bay Sun FC | Cong An Ha Noi"
+   "detail": "330 upcoming fixtures; 5 of 48 overdue settled (2 by fuzzy names); 22/22 days read; names to alias: Carolina Ascent FC | Johnstone Burgh FC | Inverness Caledonian Thistle | Universidad Católica (Quito) | Real Oruro | Olympiacos | Egnatia | Port FC | Once Caldas | Tampa Bay Sun FC | Cong An Ha Noi | Jong PSV"
   },
   {
    "source": "openfootball",
@@ -32,14 +27,9 @@
    "detail": "264 results, 107 fixtures next 14d"
   },
   {
-   "source": "The Odds API",
+   "source": "Run mode",
    "ok": true,
-   "detail": "11 events fetched, 8 with 1X2 odds"
-  },
-  {
-   "source": "ClubElo",
-   "ok": false,
-   "detail": "fetch failed"
+   "detail": "results-only: football-data.co.uk, The Odds API and ClubElo skipped this run"
   },
   {
    "source": "SportPesa",
@@ -49,7 +39,7 @@
   {
    "source": "Google News RSS",
    "ok": true,
-   "detail": "54 teams fetched, 0 failed"
+   "detail": "277 teams fetched, 0 failed"
   }
  ],
  "unmatchedListed": [
