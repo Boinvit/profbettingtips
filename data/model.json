@@ -10,7 +10,7 @@
   "temp": 1,
   "wOdds": 0.9749
  },
- "tunedOn": 90525,
+ "tunedOn": 90575,
  "history": [
   {
    "at": "2026-10-28T18:17:44.491Z",
@@ -923,6 +923,30 @@
     "temp": 1,
     "wOdds": 0.9749
    }
+  },
+  {
+   "at": "2026-11-29T17:45:36.099Z",
+   "n": 90575,
+   "adopted": false,
+   "v": 3,
+   "logloss": [
+    1.0135,
+    1.0135
+   ],
+   "acc": [
+    0.4952,
+    0.4952
+   ],
+   "params": {
+    "k": 17.375,
+    "homeAdv": 77.5,
+    "eloScale": 654.1667,
+    "wAD": 0.25,
+    "adAlpha": 0.0587,
+    "drawBoost": 0.1,
+    "temp": 1,
+    "wOdds": 0.9749
+   }
   }
  ],
  "top": [
@@ -934,9 +958,9 @@
   },
   {
    "team": "Barcelona",
-   "elo": 1912,
-   "att": 2.11,
-   "def": 0.68
+   "elo": 1917,
+   "att": 2.2,
+   "def": 0.69
   },
   {
    "team": "Inter",
@@ -969,12 +993,6 @@
    "def": 0.71
   },
   {
-   "team": "Celtic",
-   "elo": 1873,
-   "att": 1.57,
-   "def": 0.71
-  },
-  {
    "team": "Galatasaray",
    "elo": 1870,
    "att": 1.61,
@@ -985,6 +1003,12 @@
    "elo": 1869,
    "att": 1.82,
    "def": 0.77
+  },
+  {
+   "team": "Celtic",
+   "elo": 1858,
+   "att": 1.51,
+   "def": 0.78
   },
   {
    "team": "PSV Eindhoven",
@@ -1072,11 +1096,11 @@
   },
   {
    "team": "Liverpool",
-   "elo": 1785,
-   "att": 1.39,
+   "elo": 1783,
+   "att": 1.35,
    "def": 0.83
   }
  ],
- "matches": 90525,
- "updated": "2026-11-29T11:50:28.354Z"
+ "matches": 90575,
+ "updated": "2026-11-29T17:45:36.099Z"
 }
