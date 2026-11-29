@@ -1,20 +1,15 @@
 {
- "updated": "2026-11-28T23:38:59.531Z",
+ "updated": "2026-11-29T03:01:22.315Z",
  "health": [
-  {
-   "source": "football-data.co.uk",
-   "ok": true,
-   "detail": "40 files ok, 0 failed; 4813 results, 261 fixtures"
-  },
   {
    "source": "football-data.org",
    "ok": true,
-   "detail": "58 results, 114 fixtures"
+   "detail": "44 results, 139 fixtures"
   },
   {
    "source": "API-Football",
    "ok": false,
-   "detail": "0 results, 0 fixtures (issues: 2026-11-27: {\"token\":\"Error/Missing application key. Go to https://www.api-football.com/documentation-v3 to learn how to get your API application key.\"}; 2026-1)"
+   "detail": "0 results, 0 fixtures (issues: 2026-11-28: {\"token\":\"Error/Missing application key. Go to https://www.api-football.com/documentation-v3 to learn how to get your API application key.\"}; 2026-1)"
   },
   {
    "source": "OpenLigaDB",
@@ -24,7 +19,7 @@
   {
    "source": "ESPN",
    "ok": true,
-   "detail": "236 upcoming fixtures; 14 of 56 overdue settled (4 by fuzzy names); 21/21 days read; names to alias: Johnstone Burgh FC | Inverness Caledonian Thistle | Universidad Católica (Quito) | Real Oruro | Purdue | Olympiacos | Egnatia | Once Caldas | CD FAS | Cong An Ha Noi | Jong PSV | OL Lyonnes"
+   "detail": "342 upcoming fixtures; 5 of 48 overdue settled (1 by fuzzy names); 22/22 days read; names to alias: Johnstone Burgh FC | Inverness Caledonian Thistle | Universidad Católica (Quito) | Oriente Petrolero | Rubio Ñú | Real Oruro | Olympiacos | Egnatia | Once Caldas | CD FAS | Cong An Ha Noi | Jong PSV"
   },
   {
    "source": "openfootball",
@@ -32,14 +27,9 @@
    "detail": "264 results, 107 fixtures next 14d"
   },
   {
-   "source": "The Odds API",
+   "source": "Run mode",
    "ok": true,
-   "detail": "13 events fetched, 9 with 1X2 odds"
-  },
-  {
-   "source": "ClubElo",
-   "ok": false,
-   "detail": "fetch failed"
+   "detail": "results-only: football-data.co.uk, The Odds API and ClubElo skipped this run"
   },
   {
    "source": "SportPesa",
@@ -49,7 +39,7 @@
   {
    "source": "Google News RSS",
    "ok": true,
-   "detail": "55 teams fetched, 1 failed"
+   "detail": "298 teams fetched, 3 failed"
   }
  ],
  "unmatchedListed": [
