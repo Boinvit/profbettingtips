@@ -1,15 +1,10 @@
 {
- "updated": "2026-11-29T17:45:36.099Z",
+ "updated": "2026-11-29T20:26:23.317Z",
  "health": [
-  {
-   "source": "football-data.co.uk",
-   "ok": true,
-   "detail": "40 files ok, 0 failed; 4813 results, 261 fixtures"
-  },
   {
    "source": "football-data.org",
    "ok": true,
-   "detail": "63 results, 116 fixtures"
+   "detail": "66 results, 110 fixtures"
   },
   {
    "source": "API-Football",
@@ -19,12 +14,12 @@
   {
    "source": "OpenLigaDB",
    "ok": true,
-   "detail": "97 results, 18 fixtures (German Bundesliga)"
+   "detail": "99 results, 18 fixtures (German Bundesliga)"
   },
   {
    "source": "ESPN",
    "ok": true,
-   "detail": "276 upcoming fixtures; 43 of 91 overdue settled (8 by fuzzy names); 21/21 days read; names to alias: Deportivo | Nueillaubiers | Sint-Truidense | TSV Eintracht Braunschweig | Carolina Ascent FC | Johnstone Burgh FC | Inverness Caledonian Thistle | Universidad Católica (Quito) | Aucas | Real Oruro | Levski Sofia | Olympiacos"
+   "detail": "262 upcoming fixtures; 18 of 71 overdue settled (5 by fuzzy names); 21/21 days read; names to alias: Deportivo | Nueillaubiers | Sint-Truidense | Olympiacos | Carolina Ascent FC | Johnstone Burgh FC | Inverness Caledonian Thistle | Universidad Católica (Quito) | Aucas | Real Oruro | Egnatia | Iberia 1999"
   },
   {
    "source": "openfootball",
@@ -32,14 +27,9 @@
    "detail": "264 results, 106 fixtures next 14d"
   },
   {
-   "source": "The Odds API",
+   "source": "Run mode",
    "ok": true,
-   "detail": "26 events fetched, 8 with 1X2 odds"
-  },
-  {
-   "source": "ClubElo",
-   "ok": false,
-   "detail": "fetch failed"
+   "detail": "results-only: football-data.co.uk, The Odds API and ClubElo skipped this run"
   },
   {
    "source": "SportPesa",
@@ -49,7 +39,7 @@
   {
    "source": "Google News RSS",
    "ok": true,
-   "detail": "203 teams fetched, 0 failed"
+   "detail": "36 teams fetched, 0 failed"
   }
  ],
  "unmatchedListed": [

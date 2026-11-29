@@ -1011,16 +1011,16 @@
    "def": 0.78
   },
   {
+   "team": "Roma",
+   "elo": 1847,
+   "att": 1.94,
+   "def": 0.79
+  },
+  {
    "team": "PSV Eindhoven",
    "elo": 1844,
    "att": 1.61,
    "def": 0.79
-  },
-  {
-   "team": "Roma",
-   "elo": 1844,
-   "att": 1.89,
-   "def": 0.83
   },
   {
    "team": "St. Gilloise",
@@ -1030,15 +1030,9 @@
   },
   {
    "team": "Arsenal",
-   "elo": 1839,
-   "att": 1.06,
-   "def": 0.62
-  },
-  {
-   "team": "Club Brugge",
-   "elo": 1832,
-   "att": 1.77,
-   "def": 0.76
+   "elo": 1836,
+   "att": 1.09,
+   "def": 0.68
   },
   {
    "team": "Bodo/Glimt",
@@ -1059,22 +1053,34 @@
    "def": 0.52
   },
   {
-   "team": "Dortmund",
-   "elo": 1823,
-   "att": 1.17,
-   "def": 0.54
-  },
-  {
    "team": "Rangers",
    "elo": 1823,
    "att": 1.43,
    "def": 0.85
   },
   {
+   "team": "Club Brugge",
+   "elo": 1812,
+   "att": 1.7,
+   "def": 0.83
+  },
+  {
+   "team": "Dortmund",
+   "elo": 1810,
+   "att": 1.13,
+   "def": 0.58
+  },
+  {
    "team": "Man City",
-   "elo": 1801,
-   "att": 1.31,
-   "def": 0.95
+   "elo": 1803,
+   "att": 1.32,
+   "def": 0.99
+  },
+  {
+   "team": "Fenerbahce",
+   "elo": 1797,
+   "att": 1.71,
+   "def": 0.71
   },
   {
    "team": "Como",
@@ -1089,18 +1095,12 @@
    "def": 0.5
   },
   {
-   "team": "Fenerbahce",
-   "elo": 1792,
-   "att": 1.67,
-   "def": 0.81
-  },
-  {
    "team": "Liverpool",
    "elo": 1783,
    "att": 1.35,
    "def": 0.83
   }
  ],
- "matches": 90575,
- "updated": "2026-11-29T17:45:36.099Z"
+ "matches": 90596,
+ "updated": "2026-11-29T20:26:23.317Z"
 }
