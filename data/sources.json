@@ -1,10 +1,15 @@
 {
- "updated": "2026-11-30T12:18:17.081Z",
+ "updated": "2026-11-30T22:29:20.666Z",
  "health": [
+  {
+   "source": "football-data.co.uk",
+   "ok": true,
+   "detail": "40 files ok, 0 failed; 4978 results, 261 fixtures"
+  },
   {
    "source": "football-data.org",
    "ok": true,
-   "detail": "81 results, 105 fixtures"
+   "detail": "86 results, 100 fixtures"
   },
   {
    "source": "API-Football",
@@ -19,7 +24,7 @@
   {
    "source": "ESPN",
    "ok": true,
-   "detail": "323 upcoming fixtures; 0 of 58 overdue settled (0 by fuzzy names); 22/22 days read; names to alias: Deportivo | Nueillaubiers | Sint-Truidense | Olympiacos | Deportivo Armenio | O'Higgins | Once Caldas | Carolina Ascent FC | Johnstone Burgh FC | Inverness Caledonian Thistle | Universidad Católica (Quito) | Aucas"
+   "detail": "320 upcoming fixtures; 9 of 69 overdue settled (1 by fuzzy names); 19/19 days read; names to alias: Deportivo | Nueillaubiers | Sint-Truidense | Olympiacos | Deportivo Armenio | O'Higgins | Once Caldas | Carolina Ascent FC | Johnstone Burgh FC | Inverness Caledonian Thistle | Universidad Católica (Quito) | Aucas"
   },
   {
    "source": "openfootball",
@@ -27,9 +32,14 @@
    "detail": "264 results, 106 fixtures next 14d"
   },
   {
-   "source": "Run mode",
+   "source": "The Odds API",
    "ok": true,
-   "detail": "results-only: football-data.co.uk, The Odds API and ClubElo skipped this run"
+   "detail": "8 events fetched, 8 with 1X2 odds"
+  },
+  {
+   "source": "ClubElo",
+   "ok": false,
+   "detail": "fetch failed"
   },
   {
    "source": "SportPesa",
@@ -39,7 +49,7 @@
   {
    "source": "Google News RSS",
    "ok": true,
-   "detail": "6 teams fetched, 0 failed"
+   "detail": "197 teams fetched, 16 failed"
   }
  ],
  "unmatchedListed": [

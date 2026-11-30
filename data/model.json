@@ -982,7 +982,7 @@
   },
   {
    "team": "Barcelona",
-   "elo": 1917,
+   "elo": 1922,
    "att": 2.2,
    "def": 0.69
   },
@@ -1011,16 +1011,16 @@
    "def": 0.68
   },
   {
-   "team": "Galatasaray",
-   "elo": 1870,
-   "att": 1.61,
-   "def": 0.76
-  },
-  {
    "team": "Benfica",
    "elo": 1869,
    "att": 1.82,
    "def": 0.77
+  },
+  {
+   "team": "Galatasaray",
+   "elo": 1867,
+   "att": 1.55,
+   "def": 0.75
   },
   {
    "team": "Sp Lisbon",
@@ -1059,16 +1059,16 @@
    "def": 0.68
   },
   {
+   "team": "Olympiakos",
+   "elo": 1834,
+   "att": 1.4,
+   "def": 0.51
+  },
+  {
    "team": "Bodo/Glimt",
    "elo": 1827,
    "att": 1.56,
    "def": 0.52
-  },
-  {
-   "team": "Olympiakos",
-   "elo": 1826,
-   "att": 1.39,
-   "def": 0.54
   },
   {
    "team": "Zenit",
@@ -1119,12 +1119,12 @@
    "def": 0.71
   },
   {
-   "team": "Liverpool",
-   "elo": 1783,
-   "att": 1.35,
-   "def": 0.83
+   "team": "Milan",
+   "elo": 1785,
+   "att": 1.37,
+   "def": 0.8
   }
  ],
- "matches": 90622,
- "updated": "2026-11-30T12:18:17.081Z"
+ "matches": 90643,
+ "updated": "2026-11-30T22:29:20.666Z"
 }
