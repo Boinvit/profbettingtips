@@ -10,7 +10,7 @@
   "temp": 1,
   "wOdds": 0.9749
  },
- "tunedOn": 90710,
+ "tunedOn": 90759,
  "history": [
   {
    "at": "2026-10-28T18:17:44.491Z",
@@ -1043,6 +1043,30 @@
     "temp": 1,
     "wOdds": 0.9749
    }
+  },
+  {
+   "at": "2026-12-03T17:17:17.990Z",
+   "n": 90759,
+   "adopted": false,
+   "v": 3,
+   "logloss": [
+    1.0134,
+    1.0134
+   ],
+   "acc": [
+    0.4952,
+    0.4952
+   ],
+   "params": {
+    "k": 17.375,
+    "homeAdv": 77.5,
+    "eloScale": 654.1667,
+    "wAD": 0.25,
+    "adAlpha": 0.0587,
+    "drawBoost": 0.1,
+    "temp": 1,
+    "wOdds": 0.9749
+   }
   }
  ],
  "top": [
@@ -1054,8 +1078,8 @@
   },
   {
    "team": "Barcelona",
-   "elo": 1922,
-   "att": 2.2,
+   "elo": 1925,
+   "att": 2.15,
    "def": 0.69
   },
   {
@@ -1078,9 +1102,9 @@
   },
   {
    "team": "Real Madrid",
-   "elo": 1876,
-   "att": 1.87,
-   "def": 0.68
+   "elo": 1887,
+   "att": 1.98,
+   "def": 0.61
   },
   {
    "team": "Benfica",
@@ -1102,9 +1126,9 @@
   },
   {
    "team": "Celtic",
-   "elo": 1858,
-   "att": 1.51,
-   "def": 0.78
+   "elo": 1864,
+   "att": 1.54,
+   "def": 0.77
   },
   {
    "team": "Roma",
@@ -1126,8 +1150,8 @@
   },
   {
    "team": "Arsenal",
-   "elo": 1836,
-   "att": 1.09,
+   "elo": 1834,
+   "att": 1.06,
    "def": 0.68
   },
   {
@@ -1143,16 +1167,16 @@
    "def": 0.52
   },
   {
+   "team": "Rangers",
+   "elo": 1827,
+   "att": 1.46,
+   "def": 0.8
+  },
+  {
    "team": "Zenit",
    "elo": 1824,
    "att": 1.62,
    "def": 0.52
-  },
-  {
-   "team": "Rangers",
-   "elo": 1823,
-   "att": 1.43,
-   "def": 0.85
   },
   {
    "team": "Club Brugge",
@@ -1161,22 +1185,10 @@
    "def": 0.83
   },
   {
-   "team": "Dortmund",
-   "elo": 1810,
-   "att": 1.13,
-   "def": 0.58
-  },
-  {
-   "team": "Como",
-   "elo": 1807,
-   "att": 1.58,
-   "def": 0.58
-  },
-  {
    "team": "Man City",
-   "elo": 1803,
+   "elo": 1810,
    "att": 1.32,
-   "def": 0.99
+   "def": 0.93
   },
   {
    "team": "AEK",
@@ -1191,12 +1203,24 @@
    "def": 0.71
   },
   {
+   "team": "Dortmund",
+   "elo": 1791,
+   "att": 1.14,
+   "def": 0.72
+  },
+  {
    "team": "Milan",
    "elo": 1785,
    "att": 1.37,
    "def": 0.8
+  },
+  {
+   "team": "Liverpool",
+   "elo": 1785,
+   "att": 1.36,
+   "def": 0.82
   }
  ],
- "matches": 90710,
- "updated": "2026-12-02T17:25:56.290Z"
+ "matches": 90759,
+ "updated": "2026-12-03T17:17:17.990Z"
 }
