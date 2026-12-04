@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T09:55:33.972Z",
+ "updated": "2026-12-04T19:00:16.032Z",
  "health": [
   {
    "source": "football-data.org",
@@ -19,7 +19,7 @@
   {
    "source": "ESPN",
    "ok": true,
-   "detail": "335 upcoming fixtures; 0 of 33 overdue settled (0 by fuzzy names); 22/22 days read; names to alias: Peñarol | Quick Boys | VVSB | Nueillaubiers | Sint-Truidense | O'Higgins | Carolina Ascent FC | Johnstone Burgh FC | Inverness Caledonian Thistle | Olympiacos | Tampa Bay Sun FC | Jong PSV"
+   "detail": "317 upcoming fixtures; 1 of 33 overdue settled (0 by fuzzy names); 21/21 days read; names to alias: Peñarol | Quick Boys | VVSB | Nueillaubiers | Sint-Truidense | O'Higgins | Carolina Ascent FC | Johnstone Burgh FC | Inverness Caledonian Thistle | Olympiacos | Tampa Bay Sun FC | Jong PSV"
   },
   {
    "source": "openfootball",
@@ -39,7 +39,7 @@
   {
    "source": "Google News RSS",
    "ok": true,
-   "detail": "10 teams fetched, 0 failed"
+   "detail": "405 teams fetched, 15 failed"
   }
  ],
  "unmatchedListed": [
