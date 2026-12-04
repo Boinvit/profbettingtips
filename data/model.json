@@ -1114,9 +1114,9 @@
   },
   {
    "team": "Galatasaray",
-   "elo": 1867,
-   "att": 1.55,
-   "def": 0.75
+   "elo": 1869,
+   "att": 1.58,
+   "def": 0.79
   },
   {
    "team": "Sp Lisbon",
@@ -1209,18 +1209,18 @@
    "def": 0.72
   },
   {
+   "team": "Viking",
+   "elo": 1786,
+   "att": 1.65,
+   "def": 0.77
+  },
+  {
    "team": "Milan",
    "elo": 1785,
    "att": 1.37,
    "def": 0.8
-  },
-  {
-   "team": "Liverpool",
-   "elo": 1785,
-   "att": 1.36,
-   "def": 0.82
   }
  ],
- "matches": 90766,
- "updated": "2026-12-04T19:00:16.032Z"
+ "matches": 90769,
+ "updated": "2026-12-04T20:45:09.483Z"
 }
