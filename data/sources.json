@@ -1,6 +1,11 @@
 {
- "updated": "2026-12-05T01:45:52.706Z",
+ "updated": "2026-12-05T02:54:07.321Z",
  "health": [
+  {
+   "source": "football-data.co.uk",
+   "ok": true,
+   "detail": "40 files ok, 0 failed; 5129 results, 225 fixtures"
+  },
   {
    "source": "football-data.org",
    "ok": true,
@@ -19,7 +24,7 @@
   {
    "source": "ESPN",
    "ok": true,
-   "detail": "339 upcoming fixtures; 18 of 53 overdue settled (0 by fuzzy names); 22/22 days read; names to alias: Helmond Sport | Jong AZ | TOP Oss | Peñarol | Quick Boys | Gimnástica Torrelavega | VVSB | Nueillaubiers | Sint-Truidense | O'Higgins | Montlucon Football | Carolina Ascent FC"
+   "detail": "339 upcoming fixtures; 0 of 33 overdue settled (0 by fuzzy names); 22/22 days read; names to alias: Helmond Sport | Jong AZ | TOP Oss | Peñarol | Quick Boys | VVSB | Nueillaubiers | Sint-Truidense | O'Higgins | Carolina Ascent FC | Johnstone Burgh FC | Inverness Caledonian Thistle"
   },
   {
    "source": "openfootball",
@@ -27,9 +32,14 @@
    "detail": "274 results, 96 fixtures next 14d"
   },
   {
-   "source": "Run mode",
+   "source": "The Odds API",
    "ok": true,
-   "detail": "results-only: football-data.co.uk, The Odds API and ClubElo skipped this run"
+   "detail": "8 events fetched, 8 with 1X2 odds"
+  },
+  {
+   "source": "ClubElo",
+   "ok": false,
+   "detail": "fetch failed"
   },
   {
    "source": "SportPesa",
@@ -39,7 +49,7 @@
   {
    "source": "Google News RSS",
    "ok": true,
-   "detail": "400 teams fetched, 6 failed"
+   "detail": "112 teams fetched, 0 failed"
   }
  ],
  "unmatchedListed": [
