@@ -1,30 +1,25 @@
 {
- "updated": "2026-12-04T20:45:09.483Z",
+ "updated": "2026-12-05T01:45:52.706Z",
  "health": [
-  {
-   "source": "football-data.co.uk",
-   "ok": true,
-   "detail": "40 files ok, 0 failed; 5129 results, 225 fixtures"
-  },
   {
    "source": "football-data.org",
    "ok": true,
-   "detail": "22 results, 108 fixtures"
+   "detail": "28 results, 145 fixtures"
   },
   {
    "source": "API-Football",
    "ok": false,
-   "detail": "0 results, 0 fixtures (issues: 2026-12-03: {\"token\":\"Error/Missing application key. Go to https://www.api-football.com/documentation-v3 to learn how to get your API application key.\"}; 2026-1)"
+   "detail": "0 results, 0 fixtures (issues: 2026-12-04: {\"token\":\"Error/Missing application key. Go to https://www.api-football.com/documentation-v3 to learn how to get your API application key.\"}; 2026-1)"
   },
   {
    "source": "OpenLigaDB",
    "ok": true,
-   "detail": "99 results, 18 fixtures (German Bundesliga)"
+   "detail": "100 results, 18 fixtures (German Bundesliga)"
   },
   {
    "source": "ESPN",
    "ok": true,
-   "detail": "307 upcoming fixtures; 3 of 36 overdue settled (0 by fuzzy names); 21/21 days read; names to alias: Peñarol | Quick Boys | VVSB | Nueillaubiers | Sint-Truidense | O'Higgins | Carolina Ascent FC | Johnstone Burgh FC | Inverness Caledonian Thistle | Olympiacos | Tampa Bay Sun FC | Jong PSV"
+   "detail": "339 upcoming fixtures; 18 of 53 overdue settled (0 by fuzzy names); 22/22 days read; names to alias: Helmond Sport | Jong AZ | TOP Oss | Peñarol | Quick Boys | Gimnástica Torrelavega | VVSB | Nueillaubiers | Sint-Truidense | O'Higgins | Montlucon Football | Carolina Ascent FC"
   },
   {
    "source": "openfootball",
@@ -32,14 +27,9 @@
    "detail": "274 results, 96 fixtures next 14d"
   },
   {
-   "source": "The Odds API",
+   "source": "Run mode",
    "ok": true,
-   "detail": "25 events fetched, 8 with 1X2 odds"
-  },
-  {
-   "source": "ClubElo",
-   "ok": false,
-   "detail": "fetch failed"
+   "detail": "results-only: football-data.co.uk, The Odds API and ClubElo skipped this run"
   },
   {
    "source": "SportPesa",
@@ -49,7 +39,7 @@
   {
    "source": "Google News RSS",
    "ok": true,
-   "detail": "123 teams fetched, 3 failed"
+   "detail": "400 teams fetched, 6 failed"
   }
  ],
  "unmatchedListed": [

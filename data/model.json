@@ -10,7 +10,7 @@
   "temp": 1,
   "wOdds": 0.9749
  },
- "tunedOn": 90759,
+ "tunedOn": 90790,
  "history": [
   {
    "at": "2026-10-28T18:17:44.491Z",
@@ -1067,14 +1067,38 @@
     "temp": 1,
     "wOdds": 0.9749
    }
+  },
+  {
+   "at": "2026-12-05T01:45:52.706Z",
+   "n": 90790,
+   "adopted": false,
+   "v": 3,
+   "logloss": [
+    1.0134,
+    1.0134
+   ],
+   "acc": [
+    0.4952,
+    0.4952
+   ],
+   "params": {
+    "k": 17.375,
+    "homeAdv": 77.5,
+    "eloScale": 654.1667,
+    "wAD": 0.25,
+    "adAlpha": 0.0587,
+    "drawBoost": 0.1,
+    "temp": 1,
+    "wOdds": 0.9749
+   }
   }
  ],
  "top": [
   {
    "team": "Bayern Munich",
-   "elo": 1930,
-   "att": 1.73,
-   "def": 0.58
+   "elo": 1931,
+   "att": 1.66,
+   "def": 0.54
   },
   {
    "team": "Barcelona",
@@ -1096,9 +1120,9 @@
   },
   {
    "team": "Paris SG",
-   "elo": 1894,
+   "elo": 1901,
    "att": 1.56,
-   "def": 0.69
+   "def": 0.65
   },
   {
    "team": "Real Madrid",
@@ -1120,21 +1144,15 @@
   },
   {
    "team": "Sp Lisbon",
-   "elo": 1866,
-   "att": 1.64,
-   "def": 0.77
+   "elo": 1867,
+   "att": 1.69,
+   "def": 0.82
   },
   {
    "team": "Celtic",
    "elo": 1864,
    "att": 1.54,
    "def": 0.77
-  },
-  {
-   "team": "Roma",
-   "elo": 1847,
-   "att": 1.94,
-   "def": 0.79
   },
   {
    "team": "PSV Eindhoven",
@@ -1179,6 +1197,12 @@
    "def": 0.52
   },
   {
+   "team": "Roma",
+   "elo": 1822,
+   "att": 1.72,
+   "def": 0.78
+  },
+  {
    "team": "Club Brugge",
    "elo": 1812,
    "att": 1.7,
@@ -1221,6 +1245,6 @@
    "def": 0.8
   }
  ],
- "matches": 90769,
- "updated": "2026-12-04T20:45:09.483Z"
+ "matches": 90790,
+ "updated": "2026-12-05T01:45:52.706Z"
 }
