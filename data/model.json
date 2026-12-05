@@ -10,7 +10,7 @@
   "temp": 1,
   "wOdds": 0.9749
  },
- "tunedOn": 90790,
+ "tunedOn": 90872,
  "history": [
   {
    "at": "2026-10-28T18:17:44.491Z",
@@ -1091,6 +1091,30 @@
     "temp": 1,
     "wOdds": 0.9749
    }
+  },
+  {
+   "at": "2026-12-05T18:57:54.307Z",
+   "n": 90872,
+   "adopted": false,
+   "v": 3,
+   "logloss": [
+    1.0135,
+    1.0135
+   ],
+   "acc": [
+    0.4951,
+    0.4951
+   ],
+   "params": {
+    "k": 17.375,
+    "homeAdv": 77.5,
+    "eloScale": 654.1667,
+    "wAD": 0.25,
+    "adAlpha": 0.0587,
+    "drawBoost": 0.1,
+    "temp": 1,
+    "wOdds": 0.9749
+   }
   }
  ],
  "top": [
@@ -1132,9 +1156,9 @@
   },
   {
    "team": "Benfica",
-   "elo": 1872,
-   "att": 1.88,
-   "def": 0.72
+   "elo": 1876,
+   "att": 1.94,
+   "def": 0.68
   },
   {
    "team": "Galatasaray",
@@ -1143,16 +1167,16 @@
    "def": 0.79
   },
   {
+   "team": "Celtic",
+   "elo": 1868,
+   "att": 1.63,
+   "def": 0.76
+  },
+  {
    "team": "Sp Lisbon",
    "elo": 1867,
    "att": 1.69,
    "def": 0.82
-  },
-  {
-   "team": "Celtic",
-   "elo": 1864,
-   "att": 1.54,
-   "def": 0.77
   },
   {
    "team": "PSV Eindhoven",
@@ -1180,8 +1204,8 @@
   },
   {
    "team": "Bodo/Glimt",
-   "elo": 1827,
-   "att": 1.56,
+   "elo": 1830,
+   "att": 1.57,
    "def": 0.52
   },
   {
@@ -1191,16 +1215,16 @@
    "def": 0.8
   },
   {
-   "team": "Zenit",
-   "elo": 1824,
-   "att": 1.62,
-   "def": 0.52
-  },
-  {
    "team": "Roma",
    "elo": 1822,
    "att": 1.72,
    "def": 0.78
+  },
+  {
+   "team": "Zenit",
+   "elo": 1818,
+   "att": 1.57,
+   "def": 0.53
   },
   {
    "team": "Club Brugge",
@@ -1222,9 +1246,9 @@
   },
   {
    "team": "Fenerbahce",
-   "elo": 1797,
-   "att": 1.71,
-   "def": 0.71
+   "elo": 1795,
+   "att": 1.69,
+   "def": 0.75
   },
   {
    "team": "Dortmund",
@@ -1245,6 +1269,6 @@
    "def": 0.8
   }
  ],
- "matches": 90794,
- "updated": "2026-12-05T11:50:19.328Z"
+ "matches": 90872,
+ "updated": "2026-12-05T18:57:54.307Z"
 }
