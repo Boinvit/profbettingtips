@@ -1,20 +1,15 @@
 {
- "updated": "2026-12-05T20:24:34.277Z",
+ "updated": "2026-12-06T00:57:08.007Z",
  "health": [
-  {
-   "source": "football-data.co.uk",
-   "ok": true,
-   "detail": "40 files ok, 0 failed; 5129 results, 225 fixtures"
-  },
   {
    "source": "football-data.org",
    "ok": true,
-   "detail": "44 results, 120 fixtures"
+   "detail": "54 results, 138 fixtures"
   },
   {
    "source": "API-Football",
    "ok": false,
-   "detail": "0 results, 0 fixtures (issues: 2026-12-04: {\"token\":\"Error/Missing application key. Go to https://www.api-football.com/documentation-v3 to learn how to get your API application key.\"}; 2026-1)"
+   "detail": "0 results, 0 fixtures (issues: 2026-12-05: {\"token\":\"Error/Missing application key. Go to https://www.api-football.com/documentation-v3 to learn how to get your API application key.\"}; 2026-1)"
   },
   {
    "source": "OpenLigaDB",
@@ -24,7 +19,7 @@
   {
    "source": "ESPN",
    "ok": true,
-   "detail": "231 upcoming fixtures; 10 of 59 overdue settled (1 by fuzzy names); 21/21 days read; names to alias: Deportivo | Inverness Caledonian Thistle | Dunfermline Athletic | Ayr United | Helmond Sport | Jong AZ | TOP Oss | Peñarol | Sestao | Quick Boys | Port FC | VVSB"
+   "detail": "332 upcoming fixtures; 16 of 69 overdue settled (3 by fuzzy names); 22/22 days read; names to alias: Deportivo | Inverness Caledonian Thistle | Dunfermline Athletic | Ayr United | Helmond Sport | Jong AZ | TOP Oss | Peñarol | Arosa | Quick Boys | Port FC | VVSB"
   },
   {
    "source": "openfootball",
@@ -32,14 +27,9 @@
    "detail": "274 results, 97 fixtures next 14d"
   },
   {
-   "source": "The Odds API",
+   "source": "Run mode",
    "ok": true,
-   "detail": "25 events fetched, 8 with 1X2 odds"
-  },
-  {
-   "source": "ClubElo",
-   "ok": false,
-   "detail": "fetch failed"
+   "detail": "results-only: football-data.co.uk, The Odds API and ClubElo skipped this run"
   },
   {
    "source": "SportPesa",
@@ -49,7 +39,7 @@
   {
    "source": "Google News RSS",
    "ok": true,
-   "detail": "118 teams fetched, 0 failed"
+   "detail": "196 teams fetched, 21 failed"
   }
  ],
  "unmatchedListed": [
