@@ -1,15 +1,10 @@
 {
- "updated": "2026-12-06T11:46:49.563Z",
+ "updated": "2026-12-06T17:49:44.428Z",
  "health": [
-  {
-   "source": "football-data.co.uk",
-   "ok": true,
-   "detail": "40 files ok, 0 failed; 5129 results, 225 fixtures"
-  },
   {
    "source": "football-data.org",
    "ok": true,
-   "detail": "47 results, 143 fixtures"
+   "detail": "57 results, 130 fixtures"
   },
   {
    "source": "API-Football",
@@ -19,27 +14,22 @@
   {
    "source": "OpenLigaDB",
    "ok": true,
-   "detail": "106 results, 17 fixtures (German Bundesliga)"
+   "detail": "107 results, 17 fixtures (German Bundesliga)"
   },
   {
    "source": "ESPN",
    "ok": true,
-   "detail": "321 upcoming fixtures; 2 of 53 overdue settled (1 by fuzzy names); 22/22 days read; names to alias: Deportivo | Inverness Caledonian Thistle | Dunfermline Athletic | Ayr United | Helmond Sport | Jong AZ | TOP Oss | Peñarol | Quick Boys | Port FC | VVSB | Cong An Ha Noi"
+   "detail": "267 upcoming fixtures; 31 of 91 overdue settled (3 by fuzzy names); 21/21 days read; names to alias: Asteras Tripoli | Roda JC Kerkrade | Deportivo | Inverness Caledonian Thistle | Dunfermline Athletic | Ayr United | Helmond Sport | Jong AZ | TOP Oss | FC Den Bosch | Peñarol | De Treffers"
   },
   {
    "source": "openfootball",
    "ok": true,
-   "detail": "274 results, 97 fixtures next 14d"
+   "detail": "274 results, 96 fixtures next 14d"
   },
   {
-   "source": "The Odds API",
+   "source": "Run mode",
    "ok": true,
-   "detail": "13 events fetched, 8 with 1X2 odds"
-  },
-  {
-   "source": "ClubElo",
-   "ok": false,
-   "detail": "fetch failed"
+   "detail": "results-only: football-data.co.uk, The Odds API and ClubElo skipped this run"
   },
   {
    "source": "SportPesa",
@@ -49,7 +39,7 @@
   {
    "source": "Google News RSS",
    "ok": true,
-   "detail": "37 teams fetched, 1 failed"
+   "detail": "189 teams fetched, 0 failed"
   }
  ],
  "unmatchedListed": [
