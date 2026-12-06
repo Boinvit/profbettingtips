@@ -1239,16 +1239,16 @@
    "def": 0.51
   },
   {
-   "team": "Arsenal",
-   "elo": 1834,
-   "att": 1.06,
-   "def": 0.68
-  },
-  {
    "team": "Olympiakos",
    "elo": 1834,
    "att": 1.4,
    "def": 0.51
+  },
+  {
+   "team": "Arsenal",
+   "elo": 1831,
+   "att": 1.05,
+   "def": 0.68
   },
   {
    "team": "Bodo/Glimt",
@@ -1317,6 +1317,6 @@
    "def": 0.8
   }
  ],
- "matches": 90952,
- "updated": "2026-12-06T17:49:44.428Z"
+ "matches": 90978,
+ "updated": "2026-12-06T20:25:31.362Z"
 }
