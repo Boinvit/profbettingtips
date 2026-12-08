@@ -10,7 +10,7 @@
   "temp": 1,
   "wOdds": 0.9749
  },
- "tunedOn": 90991,
+ "tunedOn": 91032,
  "history": [
   {
    "at": "2026-10-28T18:17:44.491Z",
@@ -1187,14 +1187,38 @@
     "temp": 1,
     "wOdds": 0.9749
    }
+  },
+  {
+   "at": "2026-12-08T04:19:36.864Z",
+   "n": 91032,
+   "adopted": false,
+   "v": 3,
+   "logloss": [
+    1.0135,
+    1.0135
+   ],
+   "acc": [
+    0.4951,
+    0.4951
+   ],
+   "params": {
+    "k": 17.375,
+    "homeAdv": 77.5,
+    "eloScale": 654.1667,
+    "wAD": 0.25,
+    "adAlpha": 0.0587,
+    "drawBoost": 0.1,
+    "temp": 1,
+    "wOdds": 0.9749
+   }
   }
  ],
  "top": [
   {
    "team": "Bayern Munich",
-   "elo": 1931,
-   "att": 1.66,
-   "def": 0.54
+   "elo": 1933,
+   "att": 1.6,
+   "def": 0.51
   },
   {
    "team": "Barcelona",
@@ -1269,6 +1293,12 @@
    "def": 0.51
   },
   {
+   "team": "Rangers",
+   "elo": 1832,
+   "att": 1.45,
+   "def": 0.79
+  },
+  {
    "team": "Arsenal",
    "elo": 1831,
    "att": 1.05,
@@ -1279,12 +1309,6 @@
    "elo": 1830,
    "att": 1.57,
    "def": 0.52
-  },
-  {
-   "team": "Rangers",
-   "elo": 1827,
-   "att": 1.46,
-   "def": 0.8
   },
   {
    "team": "Roma",
@@ -1341,6 +1365,6 @@
    "def": 0.77
   }
  ],
- "matches": 91005,
- "updated": "2026-12-07T22:07:35.101Z"
+ "matches": 91032,
+ "updated": "2026-12-08T04:19:36.864Z"
 }
