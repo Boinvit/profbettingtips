@@ -1,15 +1,10 @@
 {
- "updated": "2026-12-08T18:12:12.985Z",
+ "updated": "2026-12-08T20:21:05.710Z",
  "health": [
-  {
-   "source": "football-data.co.uk",
-   "ok": true,
-   "detail": "40 files ok, 0 failed; 5353 results, 39 fixtures"
-  },
   {
    "source": "football-data.org",
    "ok": true,
-   "detail": "70 results, 106 fixtures"
+   "detail": "72 results, 91 fixtures"
   },
   {
    "source": "API-Football",
@@ -24,22 +19,17 @@
   {
    "source": "ESPN",
    "ok": true,
-   "detail": "335 upcoming fixtures; 5 of 59 overdue settled (0 by fuzzy names); 22/22 days read; names to alias: Roda JC Kerkrade | Peñarol | Inverness Caledonian Thistle | Dunfermline Athletic | Ayr United | Helmond Sport | Jong AZ | TOP Oss | Quick Boys | Port FC | Gimnástica Torrelavega | VVSB"
+   "detail": "302 upcoming fixtures; 5 of 34 overdue settled (0 by fuzzy names); 20/20 days read; names to alias: Roda JC Kerkrade | Peñarol | Macará | Inverness Caledonian Thistle | Helmond Sport | Jong AZ | TOP Oss | Sestao | Quick Boys | VVSB | Deportivo | Sint-Truidense"
   },
   {
    "source": "openfootball",
    "ok": true,
-   "detail": "274 results, 90 fixtures next 14d"
+   "detail": "274 results, 89 fixtures next 14d"
   },
   {
-   "source": "The Odds API",
+   "source": "Run mode",
    "ok": true,
-   "detail": "11 events fetched, 8 with 1X2 odds"
-  },
-  {
-   "source": "ClubElo",
-   "ok": false,
-   "detail": "fetch failed"
+   "detail": "results-only: football-data.co.uk, The Odds API and ClubElo skipped this run"
   },
   {
    "source": "SportPesa",
@@ -49,7 +39,7 @@
   {
    "source": "Google News RSS",
    "ok": true,
-   "detail": "198 teams fetched, 11 failed"
+   "detail": "42 teams fetched, 0 failed"
   }
  ],
  "unmatchedListed": [
