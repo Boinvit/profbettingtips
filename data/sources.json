@@ -1,15 +1,20 @@
 {
- "updated": "2026-12-08T20:21:05.710Z",
+ "updated": "2026-12-09T03:44:00.769Z",
  "health": [
+  {
+   "source": "football-data.co.uk",
+   "ok": true,
+   "detail": "40 files ok, 0 failed; 5353 results, 39 fixtures"
+  },
   {
    "source": "football-data.org",
    "ok": true,
-   "detail": "72 results, 91 fixtures"
+   "detail": "45 results, 91 fixtures"
   },
   {
    "source": "API-Football",
    "ok": false,
-   "detail": "0 results, 0 fixtures (issues: 2026-12-07: {\"token\":\"Error/Missing application key. Go to https://www.api-football.com/documentation-v3 to learn how to get your API application key.\"}; 2026-1)"
+   "detail": "0 results, 0 fixtures (issues: 2026-12-08: {\"token\":\"Error/Missing application key. Go to https://www.api-football.com/documentation-v3 to learn how to get your API application key.\"}; 2026-1)"
   },
   {
    "source": "OpenLigaDB",
@@ -19,17 +24,22 @@
   {
    "source": "ESPN",
    "ok": true,
-   "detail": "302 upcoming fixtures; 5 of 34 overdue settled (0 by fuzzy names); 20/20 days read; names to alias: Roda JC Kerkrade | Peñarol | Macará | Inverness Caledonian Thistle | Helmond Sport | Jong AZ | TOP Oss | Sestao | Quick Boys | VVSB | Deportivo | Sint-Truidense"
+   "detail": "312 upcoming fixtures; 28 of 61 overdue settled (8 by fuzzy names); 21/21 days read; names to alias: Slavia Prague | Roda JC Kerkrade | Peñarol | Macará | Inverness Caledonian Thistle | Helmond Sport | Jong AZ | TOP Oss | Quick Boys | VVSB | Deportivo | Sint-Truidense"
   },
   {
    "source": "openfootball",
    "ok": true,
-   "detail": "274 results, 89 fixtures next 14d"
+   "detail": "274 results, 88 fixtures next 14d"
   },
   {
-   "source": "Run mode",
+   "source": "The Odds API",
    "ok": true,
-   "detail": "results-only: football-data.co.uk, The Odds API and ClubElo skipped this run"
+   "detail": "8 events fetched, 8 with 1X2 odds"
+  },
+  {
+   "source": "ClubElo",
+   "ok": false,
+   "detail": "fetch failed"
   },
   {
    "source": "SportPesa",
@@ -39,7 +49,7 @@
   {
    "source": "Google News RSS",
    "ok": true,
-   "detail": "42 teams fetched, 0 failed"
+   "detail": "179 teams fetched, 4 failed"
   }
  ],
  "unmatchedListed": [
