@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-09T05:02:32.974Z",
+ "updated": "2026-12-09T18:53:18.476Z",
  "health": [
   {
    "source": "football-data.org",
    "ok": true,
-   "detail": "45 results, 91 fixtures"
+   "detail": "45 results, 88 fixtures"
   },
   {
    "source": "API-Football",
@@ -19,12 +19,12 @@
   {
    "source": "ESPN",
    "ok": true,
-   "detail": "312 upcoming fixtures; 0 of 30 overdue settled (0 by fuzzy names); 21/21 days read; names to alias: Roda JC Kerkrade | Peñarol | Inverness Caledonian Thistle | Helmond Sport | Jong AZ | TOP Oss | Quick Boys | VVSB | Sint-Truidense | Carolina Ascent FC | Olympiacos"
+   "detail": "307 upcoming fixtures; 0 of 30 overdue settled (0 by fuzzy names); 21/21 days read; names to alias: Roda JC Kerkrade | Peñarol | Inverness Caledonian Thistle | Helmond Sport | Jong AZ | TOP Oss | Quick Boys | VVSB | Sint-Truidense | Carolina Ascent FC | Olympiacos"
   },
   {
    "source": "openfootball",
    "ok": true,
-   "detail": "274 results, 88 fixtures next 14d"
+   "detail": "274 results, 86 fixtures next 14d"
   },
   {
    "source": "Run mode",
@@ -39,7 +39,7 @@
   {
    "source": "Google News RSS",
    "ok": true,
-   "detail": "6 teams fetched, 0 failed"
+   "detail": "293 teams fetched, 2 failed"
   }
  ],
  "unmatchedListed": [
