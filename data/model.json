@@ -1288,7 +1288,7 @@
  "top": [
   {
    "team": "Barcelona",
-   "elo": 1934,
+   "elo": 1935,
    "att": 2.14,
    "def": 0.68
   },
@@ -1311,16 +1311,16 @@
    "def": 0.65
   },
   {
+   "team": "Real Madrid",
+   "elo": 1896,
+   "att": 1.93,
+   "def": 0.64
+  },
+  {
    "team": "Inter",
    "elo": 1896,
    "att": 1.79,
    "def": 1
-  },
-  {
-   "team": "Real Madrid",
-   "elo": 1896,
-   "att": 1.94,
-   "def": 0.65
   },
   {
    "team": "Benfica",
@@ -1437,6 +1437,6 @@
    "def": 0.7
   }
  ],
- "matches": 91137,
- "updated": "2026-12-10T08:15:45.108Z"
+ "matches": 91141,
+ "updated": "2026-12-10T09:32:09.415Z"
 }
