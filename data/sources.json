@@ -1,15 +1,10 @@
 {
- "updated": "2026-12-13T05:57:13.112Z",
+ "updated": "2026-12-13T15:00:32.220Z",
  "health": [
-  {
-   "source": "football-data.co.uk",
-   "ok": true,
-   "detail": "40 files ok, 0 failed; 5392 results, 234 fixtures"
-  },
   {
    "source": "football-data.org",
    "ok": true,
-   "detail": "43 results, 97 fixtures"
+   "detail": "29 results, 102 fixtures"
   },
   {
    "source": "API-Football",
@@ -19,27 +14,22 @@
   {
    "source": "OpenLigaDB",
    "ok": true,
-   "detail": "114 results, 12 fixtures (German Bundesliga)"
+   "detail": "114 results, 11 fixtures (German Bundesliga)"
   },
   {
    "source": "ESPN",
    "ok": true,
-   "detail": "303 upcoming fixtures; 3 of 53 overdue settled (0 by fuzzy names); 22/22 days read; names to alias: Inverness Caledonian Thistle | Ter Leede | TOP Oss | HERA United | Roda JC Kerkrade | Quick Boys | Rugby Borough | Carolina Ascent FC | Johnstone Burgh FC | Clachnacuddin"
+   "detail": "253 upcoming fixtures; 19 of 71 overdue settled (2 by fuzzy names); 22/22 days read; names to alias: Inverness Caledonian Thistle | Ter Leede | TOP Oss | HERA United | Torreense | Deportivo | Roda JC Kerkrade | De Treffers | Quick Boys | Port FC | Cong An Ha Noi | Rugby Borough"
   },
   {
    "source": "openfootball",
    "ok": true,
-   "detail": "274 results, 81 fixtures next 14d"
+   "detail": "274 results, 62 fixtures next 14d"
   },
   {
-   "source": "The Odds API",
+   "source": "Run mode",
    "ok": true,
-   "detail": "12 events fetched, 8 with 1X2 odds"
-  },
-  {
-   "source": "ClubElo",
-   "ok": false,
-   "detail": "fetch failed"
+   "detail": "results-only: football-data.co.uk, The Odds API and ClubElo skipped this run"
   },
   {
    "source": "SportPesa",
@@ -49,7 +39,7 @@
   {
    "source": "Google News RSS",
    "ok": true,
-   "detail": "35 teams fetched, 0 failed"
+   "detail": "165 teams fetched, 11 failed"
   }
  ],
  "unmatchedListed": [
