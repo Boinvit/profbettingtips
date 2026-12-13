@@ -1,45 +1,35 @@
 {
- "updated": "2026-12-12T14:44:30.854Z",
+ "updated": "2026-12-13T01:34:19.355Z",
  "health": [
-  {
-   "source": "football-data.co.uk",
-   "ok": true,
-   "detail": "40 files ok, 0 failed; 5392 results, 234 fixtures"
-  },
   {
    "source": "football-data.org",
    "ok": true,
-   "detail": "18 results, 106 fixtures"
+   "detail": "43 results, 97 fixtures"
   },
   {
    "source": "API-Football",
    "ok": false,
-   "detail": "0 results, 0 fixtures (issues: 2026-12-11: {\"token\":\"Error/Missing application key. Go to https://www.api-football.com/documentation-v3 to learn how to get your API application key.\"}; 2026-1)"
+   "detail": "0 results, 0 fixtures (issues: 2026-12-12: {\"token\":\"Error/Missing application key. Go to https://www.api-football.com/documentation-v3 to learn how to get your API application key.\"}; 2026-1)"
   },
   {
    "source": "OpenLigaDB",
    "ok": true,
-   "detail": "109 results, 13 fixtures (German Bundesliga)"
+   "detail": "114 results, 12 fixtures (German Bundesliga)"
   },
   {
    "source": "ESPN",
    "ok": true,
-   "detail": "267 upcoming fixtures; 7 of 31 overdue settled (4 by fuzzy names); 22/22 days read; names to alias: TOP Oss | HERA United | Roda JC Kerkrade | Inverness Caledonian Thistle | Quick Boys | Rugby Borough | Carolina Ascent FC"
+   "detail": "306 upcoming fixtures; 91 of 143 overdue settled (27 by fuzzy names); 22/22 days read; names to alias: London City Lionesses | FC Fleury 91 | Saint-Malo | Ayr United | Dunfermline Athletic | Inverness Caledonian Thistle | Ter Leede | Jong AZ | TOP Oss | HERA United | FC Badalona | Madrid CFF"
   },
   {
    "source": "openfootball",
    "ok": true,
-   "detail": "274 results, 84 fixtures next 14d"
+   "detail": "274 results, 81 fixtures next 14d"
   },
   {
-   "source": "The Odds API",
+   "source": "Run mode",
    "ok": true,
-   "detail": "29 events fetched, 8 with 1X2 odds"
-  },
-  {
-   "source": "ClubElo",
-   "ok": false,
-   "detail": "fetch failed"
+   "detail": "results-only: football-data.co.uk, The Odds API and ClubElo skipped this run"
   },
   {
    "source": "SportPesa",
@@ -49,7 +39,7 @@
   {
    "source": "Google News RSS",
    "ok": true,
-   "detail": "433 teams fetched, 28 failed"
+   "detail": "261 teams fetched, 0 failed"
   }
  ],
  "unmatchedListed": [
