@@ -1,6 +1,11 @@
 {
- "updated": "2026-12-14T05:39:12.638Z",
+ "updated": "2026-12-14T13:57:38.132Z",
  "health": [
+  {
+   "source": "football-data.co.uk",
+   "ok": true,
+   "detail": "40 files ok, 0 failed; 5392 results, 234 fixtures"
+  },
   {
    "source": "football-data.org",
    "ok": true,
@@ -19,7 +24,7 @@
   {
    "source": "ESPN",
    "ok": true,
-   "detail": "278 upcoming fixtures; 6 of 69 overdue settled (0 by fuzzy names); 21/21 days read; names to alias: Deportivo | Rugby Borough | Olympiacos | Atlético Bucaramanga | Inverness Caledonian Thistle | GV San José | HERA United | Madrid CFF | The Strongest | Once Caldas | Macará | Liga de Quito"
+   "detail": "278 upcoming fixtures; 0 of 63 overdue settled (0 by fuzzy names); 21/21 days read; names to alias: Deportivo | Rugby Borough | Olympiacos | Inverness Caledonian Thistle | HERA United | De Treffers"
   },
   {
    "source": "openfootball",
@@ -27,9 +32,14 @@
    "detail": "274 results, 64 fixtures next 14d"
   },
   {
-   "source": "Run mode",
+   "source": "The Odds API",
    "ok": true,
-   "detail": "results-only: football-data.co.uk, The Odds API and ClubElo skipped this run"
+   "detail": "8 events fetched, 8 with 1X2 odds"
+  },
+  {
+   "source": "ClubElo",
+   "ok": false,
+   "detail": "fetch failed"
   },
   {
    "source": "SportPesa",
@@ -39,7 +49,7 @@
   {
    "source": "Google News RSS",
    "ok": true,
-   "detail": "120 teams fetched, 8 failed"
+   "detail": "122 teams fetched, 15 failed"
   }
  ],
  "unmatchedListed": [
