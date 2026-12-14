@@ -1390,9 +1390,9 @@
   },
   {
    "team": "Benfica",
-   "elo": 1879,
+   "elo": 1881,
    "att": 2.08,
-   "def": 0.68
+   "def": 0.73
   },
   {
    "team": "Sp Lisbon",
@@ -1419,12 +1419,6 @@
    "def": 0.77
   },
   {
-   "team": "PSV Eindhoven",
-   "elo": 1851,
-   "att": 1.55,
-   "def": 0.75
-  },
-  {
    "team": "St. Gilloise",
    "elo": 1849,
    "att": 1.55,
@@ -1447,6 +1441,12 @@
    "elo": 1834,
    "att": 1.4,
    "def": 0.51
+  },
+  {
+   "team": "PSV Eindhoven",
+   "elo": 1821,
+   "att": 1.46,
+   "def": 0.84
   },
   {
    "team": "Zenit",
@@ -1509,6 +1509,6 @@
    "def": 0.67
   }
  ],
- "matches": 91401,
- "updated": "2026-12-14T13:57:38.132Z"
+ "matches": 91414,
+ "updated": "2026-12-14T23:30:30.432Z"
 }
