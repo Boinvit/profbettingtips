@@ -1360,9 +1360,9 @@
  "top": [
   {
    "team": "Barcelona",
-   "elo": 1940,
-   "att": 2.2,
-   "def": 0.64
+   "elo": 1934,
+   "att": 2.12,
+   "def": 0.65
   },
   {
    "team": "Paris SG",
@@ -1373,14 +1373,14 @@
   {
    "team": "Porto",
    "elo": 1904,
-   "att": 1.65,
-   "def": 0.5
+   "att": 1.69,
+   "def": 0.57
   },
   {
    "team": "Real Madrid",
-   "elo": 1899,
-   "att": 1.94,
-   "def": 0.69
+   "elo": 1903,
+   "att": 2.1,
+   "def": 0.61
   },
   {
    "team": "Inter",
@@ -1497,18 +1497,18 @@
    "def": 1.03
   },
   {
-   "team": "Milan",
-   "elo": 1794,
-   "att": 1.34,
-   "def": 0.66
-  },
-  {
    "team": "Viking",
    "elo": 1793,
    "att": 1.64,
    "def": 0.75
+  },
+  {
+   "team": "Milan",
+   "elo": 1790,
+   "att": 1.27,
+   "def": 0.67
   }
  ],
- "matches": 91391,
- "updated": "2026-12-13T21:24:33.709Z"
+ "matches": 91401,
+ "updated": "2026-12-14T05:39:12.638Z"
 }
