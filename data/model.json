@@ -10,7 +10,7 @@
   "temp": 1,
   "wOdds": 0.9749
  },
- "tunedOn": 91391,
+ "tunedOn": 91463,
  "history": [
   {
    "at": "2026-10-28T18:17:44.491Z",
@@ -1355,6 +1355,30 @@
     "temp": 1,
     "wOdds": 0.9749
    }
+  },
+  {
+   "at": "2026-12-15T11:59:27.087Z",
+   "n": 91463,
+   "adopted": false,
+   "v": 3,
+   "logloss": [
+    1.0136,
+    1.0136
+   ],
+   "acc": [
+    0.4951,
+    0.4951
+   ],
+   "params": {
+    "k": 17.375,
+    "homeAdv": 77.5,
+    "eloScale": 654.1667,
+    "wAD": 0.25,
+    "adAlpha": 0.0587,
+    "drawBoost": 0.1,
+    "temp": 1,
+    "wOdds": 0.9749
+   }
   }
  ],
  "top": [
@@ -1431,16 +1455,16 @@
    "def": 0.78
   },
   {
+   "team": "Olympiakos",
+   "elo": 1837,
+   "att": 1.4,
+   "def": 0.52
+  },
+  {
    "team": "Arsenal",
    "elo": 1834,
    "att": 1.27,
    "def": 0.78
-  },
-  {
-   "team": "Olympiakos",
-   "elo": 1834,
-   "att": 1.4,
-   "def": 0.51
   },
   {
    "team": "PSV Eindhoven",
@@ -1509,6 +1533,6 @@
    "def": 0.67
   }
  ],
- "matches": 91414,
- "updated": "2026-12-14T23:30:30.432Z"
+ "matches": 91463,
+ "updated": "2026-12-15T11:59:27.087Z"
 }
