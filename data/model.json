@@ -1384,9 +1384,9 @@
  "top": [
   {
    "team": "Barcelona",
-   "elo": 1934,
+   "elo": 1936,
    "att": 2.12,
-   "def": 0.65
+   "def": 0.61
   },
   {
    "team": "Paris SG",
@@ -1509,16 +1509,16 @@
    "def": 0.53
   },
   {
+   "team": "Man City",
+   "elo": 1801,
+   "att": 1.44,
+   "def": 0.97
+  },
+  {
    "team": "Fenerbahce",
    "elo": 1799,
    "att": 1.69,
    "def": 0.77
-  },
-  {
-   "team": "Man City",
-   "elo": 1796,
-   "att": 1.31,
-   "def": 1.03
   },
   {
    "team": "Viking",
@@ -1533,6 +1533,6 @@
    "def": 0.67
   }
  ],
- "matches": 91463,
- "updated": "2026-12-15T17:02:29.922Z"
+ "matches": 91471,
+ "updated": "2026-12-16T05:54:47.058Z"
 }
