@@ -10,7 +10,7 @@
   "temp": 1,
   "wOdds": 0.9749
  },
- "tunedOn": 91463,
+ "tunedOn": 91498,
  "history": [
   {
    "at": "2026-10-28T18:17:44.491Z",
@@ -1379,20 +1379,50 @@
     "temp": 1,
     "wOdds": 0.9749
    }
+  },
+  {
+   "at": "2026-12-16T23:59:39.824Z",
+   "n": 91498,
+   "adopted": false,
+   "v": 3,
+   "logloss": [
+    1.0135,
+    1.0135
+   ],
+   "acc": [
+    0.4951,
+    0.4951
+   ],
+   "params": {
+    "k": 17.375,
+    "homeAdv": 77.5,
+    "eloScale": 654.1667,
+    "wAD": 0.25,
+    "adAlpha": 0.0587,
+    "drawBoost": 0.1,
+    "temp": 1,
+    "wOdds": 0.9749
+   }
   }
  ],
  "top": [
   {
    "team": "Barcelona",
-   "elo": 1936,
-   "att": 2.12,
+   "elo": 1923,
+   "att": 2.06,
+   "def": 0.71
+  },
+  {
+   "team": "Real Madrid",
+   "elo": 1920,
+   "att": 2.2,
    "def": 0.61
   },
   {
    "team": "Paris SG",
-   "elo": 1905,
-   "att": 1.45,
-   "def": 0.57
+   "elo": 1908,
+   "att": 1.41,
+   "def": 0.54
   },
   {
    "team": "Porto",
@@ -1401,22 +1431,16 @@
    "def": 0.57
   },
   {
-   "team": "Real Madrid",
-   "elo": 1903,
-   "att": 2.1,
-   "def": 0.61
-  },
-  {
-   "team": "Inter",
-   "elo": 1889,
-   "att": 1.8,
-   "def": 1.06
-  },
-  {
    "team": "Benfica",
    "elo": 1881,
    "att": 2.08,
    "def": 0.73
+  },
+  {
+   "team": "Bayern Munich",
+   "elo": 1878,
+   "att": 1.53,
+   "def": 0.79
   },
   {
    "team": "Sp Lisbon",
@@ -1437,9 +1461,15 @@
    "def": 0.79
   },
   {
-   "team": "Bayern Munich",
+   "team": "Inter",
    "elo": 1865,
-   "att": 1.49,
+   "att": 1.73,
+   "def": 1.23
+  },
+  {
+   "team": "Arsenal",
+   "elo": 1858,
+   "att": 1.43,
    "def": 0.77
   },
   {
@@ -1461,16 +1491,10 @@
    "def": 0.52
   },
   {
-   "team": "Arsenal",
-   "elo": 1834,
-   "att": 1.27,
-   "def": 0.78
-  },
-  {
    "team": "PSV Eindhoven",
-   "elo": 1821,
-   "att": 1.46,
-   "def": 0.84
+   "elo": 1823,
+   "att": 1.48,
+   "def": 0.79
   },
   {
    "team": "Zenit",
@@ -1491,10 +1515,10 @@
    "def": 0.6
   },
   {
-   "team": "Roma",
-   "elo": 1806,
-   "att": 1.48,
-   "def": 0.73
+   "team": "AEK",
+   "elo": 1807,
+   "att": 1.69,
+   "def": 0.5
   },
   {
    "team": "Club Brugge",
@@ -1503,16 +1527,10 @@
    "def": 0.85
   },
   {
-   "team": "AEK",
-   "elo": 1801,
-   "att": 1.66,
-   "def": 0.53
-  },
-  {
    "team": "Man City",
-   "elo": 1801,
-   "att": 1.44,
-   "def": 0.97
+   "elo": 1804,
+   "att": 1.47,
+   "def": 0.92
   },
   {
    "team": "Fenerbahce",
@@ -1531,8 +1549,14 @@
    "elo": 1790,
    "att": 1.27,
    "def": 0.67
+  },
+  {
+   "team": "Roma",
+   "elo": 1790,
+   "att": 1.43,
+   "def": 0.94
   }
  ],
- "matches": 91473,
- "updated": "2026-12-16T18:53:59.543Z"
+ "matches": 91498,
+ "updated": "2026-12-16T23:59:39.824Z"
 }

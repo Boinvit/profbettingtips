@@ -309,7 +309,7 @@
    "status": "blocked (bot challenge)",
    "found": 0,
    "seen": 0,
-   "head": "Access Denied You don't have permission to access \"http://www.ke.sportpesa.com/en/mega-jackpot-pro\" on this server. Reference #18.d4163e17.1797440822.4ca4fc8 https://errors.edgesuite.net/18.d4163e17.1797440822.4ca4fc8"
+   "head": "Access Denied You don't have permission to access \"http://www.ke.sportpesa.com/en/mega-jackpot-pro\" on this server. Reference #18.96bd7768.1797465554.117ad68b https://errors.edgesuite.net/18.96bd7768.1797465554.117ad68b"
   },
   {
    "page": "Football",
@@ -329,5 +329,5 @@
    "apis": []
   }
  ],
- "lastAttempt": "2026-12-16T17:07:01.923Z"
+ "lastAttempt": "2026-12-16T23:59:14.454Z"
 }
