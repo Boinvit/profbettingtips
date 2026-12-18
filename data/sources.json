@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T02:14:08.969Z",
+ "updated": "2026-12-18T08:44:56.056Z",
  "health": [
   {
    "source": "football-data.org",
@@ -19,7 +19,7 @@
   {
    "source": "ESPN",
    "ok": true,
-   "detail": "231 upcoming fixtures; 0 of 23 overdue settled (0 by fuzzy names); 21/21 days read; names to alias: HSV Hoek | Mancunian Unity | HERA United"
+   "detail": "230 upcoming fixtures; 0 of 23 overdue settled (0 by fuzzy names); 21/21 days read; names to alias: HSV Hoek | Mancunian Unity | HERA United"
   },
   {
    "source": "openfootball",
@@ -39,7 +39,7 @@
   {
    "source": "Google News RSS",
    "ok": true,
-   "detail": "71 teams fetched, 24 failed"
+   "detail": "373 teams fetched, 15 failed"
   }
  ],
  "unmatchedListed": [
