@@ -1,15 +1,20 @@
 {
- "updated": "2026-12-17T23:03:34.631Z",
+ "updated": "2026-12-18T00:30:36.090Z",
  "health": [
+  {
+   "source": "football-data.co.uk",
+   "ok": true,
+   "detail": "40 files ok, 0 failed; 5633 results, 13 fixtures"
+  },
   {
    "source": "football-data.org",
    "ok": true,
-   "detail": "5 results, 68 fixtures"
+   "detail": "0 results, 69 fixtures"
   },
   {
    "source": "API-Football",
    "ok": false,
-   "detail": "0 results, 0 fixtures (issues: 2026-12-16: {\"token\":\"Error/Missing application key. Go to https://www.api-football.com/documentation-v3 to learn how to get your API application key.\"}; 2026-1)"
+   "detail": "0 results, 0 fixtures (issues: 2026-12-17: {\"token\":\"Error/Missing application key. Go to https://www.api-football.com/documentation-v3 to learn how to get your API application key.\"}; 2026-1)"
   },
   {
    "source": "OpenLigaDB",
@@ -19,7 +24,7 @@
   {
    "source": "ESPN",
    "ok": true,
-   "detail": "230 upcoming fixtures; 9 of 32 overdue settled (2 by fuzzy names); 20/20 days read; names to alias: HSV Hoek | Deportivo | Mancunian Unity | Rugby Borough | Sint-Truidense | Jong Ajax | HERA United | Pafos"
+   "detail": "230 upcoming fixtures; 1 of 24 overdue settled (0 by fuzzy names); 21/21 days read; names to alias: HSV Hoek | Mancunian Unity | HERA United"
   },
   {
    "source": "openfootball",
@@ -27,9 +32,14 @@
    "detail": "274 results, 86 fixtures next 14d"
   },
   {
-   "source": "Run mode",
+   "source": "The Odds API",
    "ok": true,
-   "detail": "results-only: football-data.co.uk, The Odds API and ClubElo skipped this run"
+   "detail": "8 events fetched, 8 with 1X2 odds"
+  },
+  {
+   "source": "ClubElo",
+   "ok": false,
+   "detail": "fetch failed"
   },
   {
    "source": "SportPesa",
@@ -39,7 +49,7 @@
   {
    "source": "Google News RSS",
    "ok": true,
-   "detail": "6 teams fetched, 0 failed"
+   "detail": "287 teams fetched, 47 failed"
   }
  ],
  "unmatchedListed": [
