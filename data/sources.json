@@ -1,10 +1,15 @@
 {
- "updated": "2026-12-19T15:52:11.451Z",
+ "updated": "2026-12-19T16:59:07.423Z",
  "health": [
+  {
+   "source": "football-data.co.uk",
+   "ok": true,
+   "detail": "40 files ok, 0 failed; 5637 results, 204 fixtures"
+  },
   {
    "source": "football-data.org",
    "ok": true,
-   "detail": "5 results, 78 fixtures"
+   "detail": "20 results, 60 fixtures"
   },
   {
    "source": "API-Football",
@@ -14,12 +19,12 @@
   {
    "source": "OpenLigaDB",
    "ok": true,
-   "detail": "118 results, 4 fixtures (German Bundesliga)"
+   "detail": "122 results, 4 fixtures (German Bundesliga)"
   },
   {
    "source": "ESPN",
    "ok": true,
-   "detail": "119 upcoming fixtures; 21 of 48 overdue settled (8 by fuzzy names); 22/22 days read; names to alias: HSV Hoek | Mancunian Unity | London City Lionesses | Inverness Caledonian Thistle | Watburgia | HERA United | Deportivo"
+   "detail": "117 upcoming fixtures; 6 of 34 overdue settled (0 by fuzzy names); 22/22 days read; names to alias: HSV Hoek | Mancunian Unity | Inverness Caledonian Thistle | HERA United"
   },
   {
    "source": "openfootball",
@@ -27,9 +32,14 @@
    "detail": "274 results, 83 fixtures next 14d"
   },
   {
-   "source": "Run mode",
+   "source": "The Odds API",
    "ok": true,
-   "detail": "results-only: football-data.co.uk, The Odds API and ClubElo skipped this run"
+   "detail": "54 events fetched, 15 with 1X2 odds"
+  },
+  {
+   "source": "ClubElo",
+   "ok": false,
+   "detail": "fetch failed"
   },
   {
    "source": "SportPesa",
@@ -39,7 +49,7 @@
   {
    "source": "Google News RSS",
    "ok": true,
-   "detail": "221 teams fetched, 1 failed"
+   "detail": "32 teams fetched, 26 failed"
   }
  ],
  "unmatchedListed": [
