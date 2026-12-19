@@ -10,32 +10,8 @@
   "temp": 1,
   "wOdds": 0.9749
  },
- "tunedOn": 91562,
+ "tunedOn": 91633,
  "history": [
-  {
-   "at": "2026-10-28T18:17:44.491Z",
-   "n": 28221,
-   "adopted": true,
-   "v": 2,
-   "logloss": [
-    1.0221,
-    1.0143
-   ],
-   "acc": [
-    0.4892,
-    0.4962
-   ],
-   "params": {
-    "k": 17.375,
-    "homeAdv": 77.5,
-    "eloScale": 654.1667,
-    "wAD": 0.25,
-    "adAlpha": 0.0587,
-    "drawBoost": 0.1,
-    "temp": 1,
-    "wOdds": 0.8083
-   }
-  },
   {
    "at": "2026-10-28T19:37:36.965Z",
    "n": 28251,
@@ -1451,6 +1427,30 @@
     "temp": 1,
     "wOdds": 0.9749
    }
+  },
+  {
+   "at": "2026-12-19T19:48:13.526Z",
+   "n": 91633,
+   "adopted": false,
+   "v": 3,
+   "logloss": [
+    1.0135,
+    1.0135
+   ],
+   "acc": [
+    0.4951,
+    0.4951
+   ],
+   "params": {
+    "k": 17.375,
+    "homeAdv": 77.5,
+    "eloScale": 654.1667,
+    "wAD": 0.25,
+    "adAlpha": 0.0587,
+    "drawBoost": 0.1,
+    "temp": 1,
+    "wOdds": 0.9749
+   }
   }
  ],
  "top": [
@@ -1468,9 +1468,9 @@
   },
   {
    "team": "Paris SG",
-   "elo": 1908,
-   "att": 1.41,
-   "def": 0.54
+   "elo": 1912,
+   "att": 1.37,
+   "def": 0.51
   },
   {
    "team": "Porto",
@@ -1510,8 +1510,8 @@
   },
   {
    "team": "Galatasaray",
-   "elo": 1866,
-   "att": 1.66,
+   "elo": 1858,
+   "att": 1.6,
    "def": 0.79
   },
   {
@@ -1551,16 +1551,16 @@
    "def": 0.53
   },
   {
-   "team": "Dortmund",
-   "elo": 1812,
-   "att": 1.2,
-   "def": 0.7
-  },
-  {
    "team": "Bodo/Glimt",
    "elo": 1810,
    "att": 1.43,
    "def": 0.6
+  },
+  {
+   "team": "Man City",
+   "elo": 1807,
+   "att": 1.47,
+   "def": 0.9
   },
   {
    "team": "AEK",
@@ -1575,10 +1575,10 @@
    "def": 0.85
   },
   {
-   "team": "Man City",
-   "elo": 1804,
-   "att": 1.47,
-   "def": 0.92
+   "team": "Dortmund",
+   "elo": 1796,
+   "att": 1.13,
+   "def": 0.73
   },
   {
    "team": "Fenerbahce",
@@ -1593,18 +1593,18 @@
    "def": 0.75
   },
   {
-   "team": "Milan",
-   "elo": 1790,
-   "att": 1.27,
-   "def": 0.67
-  },
-  {
    "team": "Roma",
    "elo": 1790,
    "att": 1.43,
    "def": 0.94
+  },
+  {
+   "team": "Milan",
+   "elo": 1788,
+   "att": 1.23,
+   "def": 0.67
   }
  ],
- "matches": 91581,
- "updated": "2026-12-19T16:59:07.423Z"
+ "matches": 91633,
+ "updated": "2026-12-19T19:48:13.526Z"
 }
