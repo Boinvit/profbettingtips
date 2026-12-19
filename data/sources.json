@@ -1,15 +1,10 @@
 {
- "updated": "2026-12-19T21:13:10.904Z",
+ "updated": "2026-12-19T22:58:39.890Z",
  "health": [
-  {
-   "source": "football-data.co.uk",
-   "ok": true,
-   "detail": "40 files ok, 0 failed; 5637 results, 204 fixtures"
-  },
   {
    "source": "football-data.org",
    "ok": true,
-   "detail": "34 results, 50 fixtures"
+   "detail": "36 results, 52 fixtures"
   },
   {
    "source": "API-Football",
@@ -24,7 +19,7 @@
   {
    "source": "ESPN",
    "ok": true,
-   "detail": "89 upcoming fixtures; 12 of 60 overdue settled (3 by fuzzy names); 21/21 days read; names to alias: London City Lionesses | ES Thaon | Asteras Tripoli | Inverness Caledonian Thistle | Rayo Majadahonda | HSV Hoek | Mancunian Unity | Olympiacos | Camioneros | Dunfermline Athletic | HERA United | Peñarol"
+   "detail": "89 upcoming fixtures; 10 of 59 overdue settled (1 by fuzzy names); 21/21 days read; names to alias: London City Lionesses | ES Thaon | Inverness Caledonian Thistle | HSV Hoek | Mancunian Unity | Camioneros | Dunfermline Athletic | Helmond Sport | HERA United | Torreense | Deportivo | FC Dordrecht"
   },
   {
    "source": "openfootball",
@@ -32,14 +27,9 @@
    "detail": "274 results, 84 fixtures next 14d"
   },
   {
-   "source": "The Odds API",
+   "source": "Run mode",
    "ok": true,
-   "detail": "17 events fetched, 8 with 1X2 odds"
-  },
-  {
-   "source": "ClubElo",
-   "ok": false,
-   "detail": "fetch failed"
+   "detail": "results-only: football-data.co.uk, The Odds API and ClubElo skipped this run"
   },
   {
    "source": "SportPesa",
@@ -49,7 +39,7 @@
   {
    "source": "Google News RSS",
    "ok": true,
-   "detail": "189 teams fetched, 2 failed"
+   "detail": "6 teams fetched, 0 failed"
   }
  ],
  "unmatchedListed": [

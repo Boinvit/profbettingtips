@@ -1456,9 +1456,9 @@
  "top": [
   {
    "team": "Barcelona",
-   "elo": 1923,
-   "att": 2.06,
-   "def": 0.71
+   "elo": 1926,
+   "att": 2.04,
+   "def": 0.63
   },
   {
    "team": "Real Madrid",
@@ -1593,18 +1593,18 @@
    "def": 0.75
   },
   {
-   "team": "Roma",
-   "elo": 1790,
-   "att": 1.43,
-   "def": 0.94
-  },
-  {
    "team": "Milan",
    "elo": 1782,
    "att": 1.2,
    "def": 0.67
+  },
+  {
+   "team": "Liverpool",
+   "elo": 1782,
+   "att": 1.35,
+   "def": 0.86
   }
  ],
- "matches": 91646,
- "updated": "2026-12-19T21:13:10.904Z"
+ "matches": 91658,
+ "updated": "2026-12-19T22:58:39.890Z"
 }
