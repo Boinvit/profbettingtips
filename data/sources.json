@@ -1,11 +1,6 @@
 {
- "updated": "2026-12-19T05:07:08.166Z",
+ "updated": "2026-12-19T10:42:51.052Z",
  "health": [
-  {
-   "source": "football-data.co.uk",
-   "ok": true,
-   "detail": "40 files ok, 0 failed; 5637 results, 204 fixtures"
-  },
   {
    "source": "football-data.org",
    "ok": true,
@@ -24,7 +19,7 @@
   {
    "source": "ESPN",
    "ok": true,
-   "detail": "200 upcoming fixtures; 0 of 24 overdue settled (0 by fuzzy names); 22/22 days read; names to alias: HSV Hoek | Mancunian Unity | Inverness Caledonian Thistle | HERA United"
+   "detail": "190 upcoming fixtures; 9 of 34 overdue settled (4 by fuzzy names); 22/22 days read; names to alias: HSV Hoek | Mancunian Unity | Inverness Caledonian Thistle | HERA United"
   },
   {
    "source": "openfootball",
@@ -32,14 +27,9 @@
    "detail": "274 results, 98 fixtures next 14d"
   },
   {
-   "source": "The Odds API",
+   "source": "Run mode",
    "ok": true,
-   "detail": "13 events fetched, 8 with 1X2 odds"
-  },
-  {
-   "source": "ClubElo",
-   "ok": false,
-   "detail": "fetch failed"
+   "detail": "results-only: football-data.co.uk, The Odds API and ClubElo skipped this run"
   },
   {
    "source": "SportPesa",
@@ -49,7 +39,7 @@
   {
    "source": "Google News RSS",
    "ok": true,
-   "detail": "108 teams fetched, 2 failed"
+   "detail": "327 teams fetched, 10 failed"
   }
  ],
  "unmatchedListed": [
