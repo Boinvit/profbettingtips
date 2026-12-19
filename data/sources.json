@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-18T23:53:22.040Z",
+ "updated": "2026-12-19T05:00:35.015Z",
  "health": [
   {
    "source": "football-data.org",
    "ok": true,
-   "detail": "5 results, 64 fixtures"
+   "detail": "4 results, 84 fixtures"
   },
   {
    "source": "API-Football",
    "ok": false,
-   "detail": "0 results, 0 fixtures (issues: 2026-12-17: {\"token\":\"Error/Missing application key. Go to https://www.api-football.com/documentation-v3 to learn how to get your API application key.\"}; 2026-1)"
+   "detail": "0 results, 0 fixtures (issues: 2026-12-18: {\"token\":\"Error/Missing application key. Go to https://www.api-football.com/documentation-v3 to learn how to get your API application key.\"}; 2026-1)"
   },
   {
    "source": "OpenLigaDB",
@@ -19,7 +19,7 @@
   {
    "source": "ESPN",
    "ok": true,
-   "detail": "207 upcoming fixtures; 8 of 32 overdue settled (2 by fuzzy names); 21/21 days read; names to alias: HSV Hoek | Mancunian Unity | Inverness Caledonian Thistle | HERA United"
+   "detail": "200 upcoming fixtures; 2 of 26 overdue settled (0 by fuzzy names); 22/22 days read; names to alias: HSV Hoek | Once Caldas | Mancunian Unity | Inverness Caledonian Thistle | HERA United | Atlético Bucaramanga | Deportivo Cali"
   },
   {
    "source": "openfootball",
@@ -39,7 +39,7 @@
   {
    "source": "Google News RSS",
    "ok": true,
-   "detail": "20 teams fetched, 0 failed"
+   "detail": "343 teams fetched, 6 failed"
   }
  ],
  "unmatchedListed": [
