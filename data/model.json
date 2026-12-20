@@ -10,32 +10,8 @@
   "temp": 1,
   "wOdds": 0.9749
  },
- "tunedOn": 91667,
+ "tunedOn": 91699,
  "history": [
-  {
-   "at": "2026-10-29T13:09:35.136Z",
-   "n": 28295,
-   "adopted": false,
-   "v": 3,
-   "logloss": [
-    1.0131,
-    1.0131
-   ],
-   "acc": [
-    0.4968,
-    0.4968
-   ],
-   "params": {
-    "k": 17.375,
-    "homeAdv": 77.5,
-    "eloScale": 654.1667,
-    "wAD": 0.25,
-    "adAlpha": 0.0587,
-    "drawBoost": 0.1,
-    "temp": 1,
-    "wOdds": 0.9749
-   }
-  },
   {
    "at": "2026-10-30T05:54:58.125Z",
    "n": 28432,
@@ -1451,6 +1427,30 @@
     "temp": 1,
     "wOdds": 0.9749
    }
+  },
+  {
+   "at": "2026-12-20T17:16:05.596Z",
+   "n": 91699,
+   "adopted": false,
+   "v": 3,
+   "logloss": [
+    1.0135,
+    1.0135
+   ],
+   "acc": [
+    0.4951,
+    0.4951
+   ],
+   "params": {
+    "k": 17.375,
+    "homeAdv": 77.5,
+    "eloScale": 654.1667,
+    "wAD": 0.25,
+    "adAlpha": 0.0587,
+    "drawBoost": 0.1,
+    "temp": 1,
+    "wOdds": 0.9749
+   }
   }
  ],
  "top": [
@@ -1491,6 +1491,12 @@
    "def": 0.75
   },
   {
+   "team": "Celtic",
+   "elo": 1874,
+   "att": 1.65,
+   "def": 0.72
+  },
+  {
    "team": "Sp Lisbon",
    "elo": 1873,
    "att": 1.67,
@@ -1503,10 +1509,10 @@
    "def": 1.2
   },
   {
-   "team": "Celtic",
-   "elo": 1868,
-   "att": 1.63,
-   "def": 0.76
+   "team": "Arsenal",
+   "elo": 1863,
+   "att": 1.46,
+   "def": 0.73
   },
   {
    "team": "Galatasaray",
@@ -1515,9 +1521,9 @@
    "def": 0.79
   },
   {
-   "team": "Arsenal",
-   "elo": 1858,
-   "att": 1.43,
+   "team": "Rangers",
+   "elo": 1849,
+   "att": 1.54,
    "def": 0.77
   },
   {
@@ -1525,12 +1531,6 @@
    "elo": 1849,
    "att": 1.55,
    "def": 0.48
-  },
-  {
-   "team": "Rangers",
-   "elo": 1840,
-   "att": 1.48,
-   "def": 0.78
   },
   {
    "team": "Olympiakos",
@@ -1551,16 +1551,16 @@
    "def": 0.53
   },
   {
+   "team": "Man City",
+   "elo": 1812,
+   "att": 1.59,
+   "def": 0.89
+  },
+  {
    "team": "Bodo/Glimt",
    "elo": 1810,
    "att": 1.43,
    "def": 0.6
-  },
-  {
-   "team": "Man City",
-   "elo": 1807,
-   "att": 1.47,
-   "def": 0.9
   },
   {
    "team": "AEK",
@@ -1599,12 +1599,12 @@
    "def": 0.67
   },
   {
-   "team": "Liverpool",
-   "elo": 1782,
-   "att": 1.35,
-   "def": 0.86
+   "team": "Lazio",
+   "elo": 1777,
+   "att": 1.48,
+   "def": 0.81
   }
  ],
- "matches": 91667,
- "updated": "2026-12-20T14:27:11.443Z"
+ "matches": 91699,
+ "updated": "2026-12-20T17:16:05.596Z"
 }
