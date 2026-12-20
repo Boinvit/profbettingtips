@@ -1,10 +1,15 @@
 {
- "updated": "2026-12-20T18:49:09.339Z",
+ "updated": "2026-12-20T21:30:38.433Z",
  "health": [
+  {
+   "source": "football-data.co.uk",
+   "ok": true,
+   "detail": "40 files ok, 0 failed; 5637 results, 204 fixtures"
+  },
   {
    "source": "football-data.org",
    "ok": true,
-   "detail": "54 results, 33 fixtures"
+   "detail": "60 results, 29 fixtures"
   },
   {
    "source": "API-Football",
@@ -14,12 +19,12 @@
   {
    "source": "OpenLigaDB",
    "ok": true,
-   "detail": "125 results, 0 fixtures (German Bundesliga)"
+   "detail": "126 results, 0 fixtures (German Bundesliga)"
   },
   {
    "source": "ESPN",
    "ok": true,
-   "detail": "96 upcoming fixtures; 11 of 63 overdue settled (2 by fuzzy names); 21/21 days read; names to alias: Sint-Truidense | Olympiacos | De Graafschap | London City Lionesses | ES Thaon | Inverness Caledonian Thistle | Deportivo | CSKA Sofia | HSV Hoek | Mancunian Unity | Rugby Borough | Jong Ajax"
+   "detail": "92 upcoming fixtures; 13 of 67 overdue settled (5 by fuzzy names); 21/21 days read; names to alias: Olympiacos | De Graafschap | London City Lionesses | ES Thaon | Inverness Caledonian Thistle | Deportivo | Jong PSV | CSKA Sofia | Sint-Truidense | HSV Hoek | Lusitania | Mancunian Unity"
   },
   {
    "source": "openfootball",
@@ -27,9 +32,14 @@
    "detail": "274 results, 86 fixtures next 14d"
   },
   {
-   "source": "Run mode",
+   "source": "The Odds API",
    "ok": true,
-   "detail": "results-only: football-data.co.uk, The Odds API and ClubElo skipped this run"
+   "detail": "13 events fetched, 8 with 1X2 odds"
+  },
+  {
+   "source": "ClubElo",
+   "ok": false,
+   "detail": "fetch failed"
   },
   {
    "source": "SportPesa",
@@ -39,7 +49,7 @@
   {
    "source": "Google News RSS",
    "ok": true,
-   "detail": "0 teams fetched, 0 failed"
+   "detail": "11 teams fetched, 0 failed"
   }
  ],
  "unmatchedListed": [

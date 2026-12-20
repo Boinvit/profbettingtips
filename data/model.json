@@ -1528,9 +1528,9 @@
   },
   {
    "team": "St. Gilloise",
-   "elo": 1849,
-   "att": 1.55,
-   "def": 0.48
+   "elo": 1846,
+   "att": 1.53,
+   "def": 0.52
   },
   {
    "team": "Olympiakos",
@@ -1540,9 +1540,9 @@
   },
   {
    "team": "PSV Eindhoven",
-   "elo": 1827,
-   "att": 1.43,
-   "def": 0.75
+   "elo": 1830,
+   "att": 1.33,
+   "def": 0.66
   },
   {
    "team": "Zenit",
@@ -1563,16 +1563,16 @@
    "def": 0.6
   },
   {
-   "team": "AEK",
-   "elo": 1807,
-   "att": 1.69,
-   "def": 0.5
+   "team": "Club Brugge",
+   "elo": 1808,
+   "att": 1.6,
+   "def": 0.87
   },
   {
-   "team": "Club Brugge",
-   "elo": 1805,
-   "att": 1.62,
-   "def": 0.85
+   "team": "AEK",
+   "elo": 1804,
+   "att": 1.59,
+   "def": 0.47
   },
   {
    "team": "Dortmund",
@@ -1605,6 +1605,6 @@
    "def": 0.81
   }
  ],
- "matches": 91711,
- "updated": "2026-12-20T18:49:09.339Z"
+ "matches": 91726,
+ "updated": "2026-12-20T21:30:38.433Z"
 }
