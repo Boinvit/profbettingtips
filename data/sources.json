@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-20T22:19:14.477Z",
+ "updated": "2026-12-21T01:33:09.781Z",
  "health": [
   {
    "source": "football-data.org",
    "ok": true,
-   "detail": "51 results, 40 fixtures"
+   "detail": "63 results, 32 fixtures"
   },
   {
    "source": "API-Football",
    "ok": false,
-   "detail": "0 results, 0 fixtures (issues: 2026-12-19: {\"token\":\"Error/Missing application key. Go to https://www.api-football.com/documentation-v3 to learn how to get your API application key.\"}; 2026-1)"
+   "detail": "0 results, 0 fixtures (issues: 2026-12-20: {\"token\":\"Error/Missing application key. Go to https://www.api-football.com/documentation-v3 to learn how to get your API application key.\"}; 2026-1)"
   },
   {
    "source": "OpenLigaDB",
@@ -19,7 +19,7 @@
   {
    "source": "ESPN",
    "ok": true,
-   "detail": "92 upcoming fixtures; 1 of 55 overdue settled (0 by fuzzy names); 21/21 days read; names to alias: Olympiacos | De Graafschap | London City Lionesses | ES Thaon | Inverness Caledonian Thistle | Deportivo | CSKA Sofia | Sint-Truidense | HSV Hoek | Mancunian Unity | Rugby Borough | Dunfermline Athletic"
+   "detail": "112 upcoming fixtures; 3 of 58 overdue settled (1 by fuzzy names); 22/22 days read; names to alias: Deportivo | Olympiacos | De Graafschap | London City Lionesses | ES Thaon | CD Argual | ASA | Inverness Caledonian Thistle | CSKA Sofia | Sint-Truidense | HSV Hoek | Mancunian Unity"
   },
   {
    "source": "openfootball",
@@ -39,7 +39,7 @@
   {
    "source": "Google News RSS",
    "ok": true,
-   "detail": "76 teams fetched, 4 failed"
+   "detail": "4 teams fetched, 0 failed"
   }
  ],
  "unmatchedListed": [
