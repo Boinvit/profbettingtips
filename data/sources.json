@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T07:01:25.122Z",
+ "updated": "2026-12-22T14:56:55.281Z",
  "health": [
   {
    "source": "football-data.org",
@@ -19,7 +19,7 @@
   {
    "source": "ESPN",
    "ok": true,
-   "detail": "116 upcoming fixtures; 0 of 21 overdue settled (0 by fuzzy names); 21/21 days read; names to alias: De Graafschap | London City Lionesses | ES Thaon | HSV Hoek | Mancunian Unity"
+   "detail": "115 upcoming fixtures; 0 of 21 overdue settled (0 by fuzzy names); 21/21 days read; names to alias: De Graafschap | London City Lionesses | ES Thaon | HSV Hoek | Mancunian Unity"
   },
   {
    "source": "openfootball",
@@ -39,7 +39,7 @@
   {
    "source": "Google News RSS",
    "ok": true,
-   "detail": "3 teams fetched, 0 failed"
+   "detail": "69 teams fetched, 6 failed"
   }
  ],
  "unmatchedListed": [
