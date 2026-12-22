@@ -1,20 +1,15 @@
 {
- "updated": "2026-12-21T22:35:34.517Z",
+ "updated": "2026-12-22T00:27:35.815Z",
  "health": [
-  {
-   "source": "football-data.co.uk",
-   "ok": true,
-   "detail": "40 files ok, 0 failed; 5637 results, 204 fixtures"
-  },
   {
    "source": "football-data.org",
    "ok": true,
-   "detail": "66 results, 28 fixtures"
+   "detail": "62 results, 45 fixtures"
   },
   {
    "source": "API-Football",
    "ok": false,
-   "detail": "0 results, 0 fixtures (issues: 2026-12-20: {\"token\":\"Error/Missing application key. Go to https://www.api-football.com/documentation-v3 to learn how to get your API application key.\"}; 2026-1)"
+   "detail": "0 results, 0 fixtures (issues: 2026-12-21: {\"token\":\"Error/Missing application key. Go to https://www.api-football.com/documentation-v3 to learn how to get your API application key.\"}; 2026-1)"
   },
   {
    "source": "OpenLigaDB",
@@ -24,7 +19,7 @@
   {
    "source": "ESPN",
    "ok": true,
-   "detail": "102 upcoming fixtures; 6 of 63 overdue settled (1 by fuzzy names); 20/20 days read; names to alias: Deportivo | Olympiacos | De Graafschap | London City Lionesses | ES Thaon | CD Argual | Inverness Caledonian Thistle | CSKA Sofia | Sint-Truidense | Red Star Belgrade | HSV Hoek | Mancunian Unity"
+   "detail": "116 upcoming fixtures; 1 of 56 overdue settled (0 by fuzzy names); 21/21 days read; names to alias: Deportivo | Olympiacos | De Graafschap | London City Lionesses | ES Thaon | CD Argual | Inverness Caledonian Thistle | CSKA Sofia | Sint-Truidense | Uniao Leiria | HSV Hoek | Mancunian Unity"
   },
   {
    "source": "openfootball",
@@ -32,14 +27,9 @@
    "detail": "274 results, 86 fixtures next 14d"
   },
   {
-   "source": "The Odds API",
+   "source": "Run mode",
    "ok": true,
-   "detail": "9 events fetched, 8 with 1X2 odds"
-  },
-  {
-   "source": "ClubElo",
-   "ok": false,
-   "detail": "fetch failed"
+   "detail": "results-only: football-data.co.uk, The Odds API and ClubElo skipped this run"
   },
   {
    "source": "SportPesa",
@@ -49,7 +39,7 @@
   {
    "source": "Google News RSS",
    "ok": true,
-   "detail": "73 teams fetched, 3 failed"
+   "detail": "4 teams fetched, 0 failed"
   }
  ],
  "unmatchedListed": [
