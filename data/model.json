@@ -1503,22 +1503,16 @@
    "def": 0.73
   },
   {
-   "team": "Inter",
-   "elo": 1870,
-   "att": 1.82,
-   "def": 1.2
-  },
-  {
-   "team": "Arsenal",
-   "elo": 1866,
-   "att": 1.5,
-   "def": 0.76
-  },
-  {
    "team": "Galatasaray",
    "elo": 1858,
    "att": 1.6,
    "def": 0.79
+  },
+  {
+   "team": "Inter",
+   "elo": 1857,
+   "att": 1.76,
+   "def": 1.2
   },
   {
    "team": "Rangers",
@@ -1531,6 +1525,12 @@
    "elo": 1846,
    "att": 1.53,
    "def": 0.52
+  },
+  {
+   "team": "Arsenal",
+   "elo": 1844,
+   "att": 1.45,
+   "def": 0.85
   },
   {
    "team": "Olympiakos",
@@ -1593,18 +1593,18 @@
    "def": 0.75
   },
   {
+   "team": "Lazio",
+   "elo": 1790,
+   "att": 1.47,
+   "def": 0.8
+  },
+  {
    "team": "Milan",
    "elo": 1782,
    "att": 1.2,
    "def": 0.67
-  },
-  {
-   "team": "Lazio",
-   "elo": 1777,
-   "att": 1.48,
-   "def": 0.81
   }
  ],
- "matches": 91780,
- "updated": "2026-12-22T20:49:09.295Z"
+ "matches": 91786,
+ "updated": "2026-12-22T22:59:36.862Z"
 }
