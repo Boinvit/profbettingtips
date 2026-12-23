@@ -1491,16 +1491,16 @@
    "def": 0.75
   },
   {
+   "team": "Sp Lisbon",
+   "elo": 1875,
+   "att": 1.69,
+   "def": 0.72
+  },
+  {
    "team": "Celtic",
    "elo": 1874,
    "att": 1.65,
    "def": 0.72
-  },
-  {
-   "team": "Sp Lisbon",
-   "elo": 1873,
-   "att": 1.67,
-   "def": 0.73
   },
   {
    "team": "Galatasaray",
@@ -1605,6 +1605,6 @@
    "def": 0.67
   }
  ],
- "matches": 91786,
- "updated": "2026-12-22T22:59:36.862Z"
+ "matches": 91788,
+ "updated": "2026-12-23T01:18:54.755Z"
 }
