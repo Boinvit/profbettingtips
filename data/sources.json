@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T01:53:36.586Z",
+ "updated": "2026-12-24T08:45:51.865Z",
  "health": [
   {
    "source": "football-data.org",
@@ -19,7 +19,7 @@
   {
    "source": "ESPN",
    "ok": true,
-   "detail": "168 upcoming fixtures; 0 of 28 overdue settled (0 by fuzzy names); 20/20 days read; names to alias: Inverness Caledonian Thistle | De Graafschap | London City Lionesses | ES Thaon | HSV Hoek | Mancunian Unity"
+   "detail": "167 upcoming fixtures; 0 of 28 overdue settled (0 by fuzzy names); 20/20 days read; names to alias: Inverness Caledonian Thistle | De Graafschap | London City Lionesses | ES Thaon | HSV Hoek | Mancunian Unity"
   },
   {
    "source": "openfootball",
@@ -39,7 +39,7 @@
   {
    "source": "Google News RSS",
    "ok": true,
-   "detail": "57 teams fetched, 1 failed"
+   "detail": "168 teams fetched, 0 failed"
   }
  ],
  "unmatchedListed": [
