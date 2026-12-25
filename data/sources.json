@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T01:48:13.082Z",
+ "updated": "2026-12-25T08:56:33.912Z",
  "health": [
   {
    "source": "football-data.org",
@@ -39,7 +39,7 @@
   {
    "source": "Google News RSS",
    "ok": true,
-   "detail": "0 teams fetched, 0 failed"
+   "detail": "196 teams fetched, 0 failed"
   }
  ],
  "unmatchedListed": [
