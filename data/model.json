@@ -1563,16 +1563,16 @@
    "def": 0.6
   },
   {
-   "team": "Club Brugge",
-   "elo": 1808,
-   "att": 1.6,
-   "def": 0.87
-  },
-  {
    "team": "AEK",
    "elo": 1806,
    "att": 1.54,
    "def": 0.48
+  },
+  {
+   "team": "Club Brugge",
+   "elo": 1802,
+   "att": 1.58,
+   "def": 0.9
   },
   {
    "team": "Dortmund",
@@ -1605,6 +1605,6 @@
    "def": 0.67
   }
  ],
- "matches": 91797,
- "updated": "2026-12-26T09:49:30.655Z"
+ "matches": 91804,
+ "updated": "2026-12-26T15:15:56.711Z"
 }
