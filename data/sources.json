@@ -1,10 +1,15 @@
 {
- "updated": "2026-12-26T19:42:03.978Z",
+ "updated": "2026-12-26T21:44:06.332Z",
  "health": [
+  {
+   "source": "football-data.co.uk",
+   "ok": true,
+   "detail": "40 files ok, 0 failed; 5850 results, 121 fixtures"
+  },
   {
    "source": "football-data.org",
    "ok": true,
-   "detail": "18 results, 68 fixtures"
+   "detail": "12 results, 74 fixtures"
   },
   {
    "source": "API-Football",
@@ -19,17 +24,22 @@
   {
    "source": "ESPN",
    "ok": true,
-   "detail": "147 upcoming fixtures; 2 of 34 overdue settled (0 by fuzzy names); 21/21 days read; names to alias: De Graafschap | London City Lionesses | ES Thaon | HSV Hoek | Mancunian Unity"
+   "detail": "145 upcoming fixtures; 1 of 34 overdue settled (0 by fuzzy names); 21/21 days read; names to alias: De Graafschap | London City Lionesses | ES Thaon | HSV Hoek | Mancunian Unity"
   },
   {
    "source": "openfootball",
    "ok": true,
-   "detail": "274 results, 88 fixtures next 14d"
+   "detail": "274 results, 87 fixtures next 14d"
   },
   {
-   "source": "Run mode",
+   "source": "The Odds API",
    "ok": true,
-   "detail": "results-only: football-data.co.uk, The Odds API and ClubElo skipped this run"
+   "detail": "11 events fetched, 8 with 1X2 odds"
+  },
+  {
+   "source": "ClubElo",
+   "ok": false,
+   "detail": "fetch failed"
   },
   {
    "source": "SportPesa",
@@ -38,8 +48,8 @@
   },
   {
    "source": "Google News RSS",
-   "ok": false,
-   "detail": "0 teams fetched, 9 failed"
+   "ok": true,
+   "detail": "179 teams fetched, 2 failed"
   }
  ],
  "unmatchedListed": [
