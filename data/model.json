@@ -1522,9 +1522,9 @@
   },
   {
    "team": "St. Gilloise",
-   "elo": 1846,
-   "att": 1.53,
-   "def": 0.52
+   "elo": 1853,
+   "att": 1.56,
+   "def": 0.49
   },
   {
    "team": "Arsenal",
@@ -1545,16 +1545,16 @@
    "def": 0.66
   },
   {
+   "team": "Man City",
+   "elo": 1819,
+   "att": 1.58,
+   "def": 0.88
+  },
+  {
    "team": "Zenit",
    "elo": 1818,
    "att": 1.57,
    "def": 0.53
-  },
-  {
-   "team": "Man City",
-   "elo": 1812,
-   "att": 1.59,
-   "def": 0.89
   },
   {
    "team": "Bodo/Glimt",
@@ -1605,6 +1605,6 @@
    "def": 0.67
   }
  ],
- "matches": 91863,
- "updated": "2026-12-26T21:44:06.332Z"
+ "matches": 91866,
+ "updated": "2026-12-26T23:37:58.589Z"
 }
