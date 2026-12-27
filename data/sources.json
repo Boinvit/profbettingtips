@@ -1,15 +1,10 @@
 {
- "updated": "2026-12-27T19:42:03.751Z",
+ "updated": "2026-12-27T21:25:40.922Z",
  "health": [
-  {
-   "source": "football-data.co.uk",
-   "ok": true,
-   "detail": "40 files ok, 0 failed; 5861 results, 121 fixtures"
-  },
   {
    "source": "football-data.org",
    "ok": true,
-   "detail": "22 results, 81 fixtures"
+   "detail": "23 results, 81 fixtures"
   },
   {
    "source": "API-Football",
@@ -24,7 +19,7 @@
   {
    "source": "ESPN",
    "ok": true,
-   "detail": "186 upcoming fixtures; 5 of 35 overdue settled (1 by fuzzy names); 21/21 days read; names to alias: Pays de Saint-Omer | London City Lionesses | ES Thaon | Mancunian Unity"
+   "detail": "186 upcoming fixtures; 3 of 33 overdue settled (1 by fuzzy names); 21/21 days read; names to alias: London City Lionesses | ES Thaon | Mancunian Unity | Sint-Truidense"
   },
   {
    "source": "openfootball",
@@ -32,14 +27,9 @@
    "detail": "274 results, 104 fixtures next 14d"
   },
   {
-   "source": "The Odds API",
+   "source": "Run mode",
    "ok": true,
-   "detail": "11 events fetched, 8 with 1X2 odds"
-  },
-  {
-   "source": "ClubElo",
-   "ok": false,
-   "detail": "fetch failed"
+   "detail": "results-only: football-data.co.uk, The Odds API and ClubElo skipped this run"
   },
   {
    "source": "SportPesa",
@@ -49,7 +39,7 @@
   {
    "source": "Google News RSS",
    "ok": true,
-   "detail": "42 teams fetched, 0 failed"
+   "detail": "17 teams fetched, 0 failed"
   }
  ],
  "unmatchedListed": [
