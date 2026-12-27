@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-26T23:37:58.589Z",
+ "updated": "2026-12-27T02:52:02.160Z",
  "health": [
   {
    "source": "football-data.org",
    "ok": true,
-   "detail": "19 results, 67 fixtures"
+   "detail": "19 results, 85 fixtures"
   },
   {
    "source": "API-Football",
    "ok": false,
-   "detail": "0 results, 0 fixtures (issues: 2026-12-25: {\"token\":\"Error/Missing application key. Go to https://www.api-football.com/documentation-v3 to learn how to get your API application key.\"}; 2026-1)"
+   "detail": "0 results, 0 fixtures (issues: 2026-12-26: {\"token\":\"Error/Missing application key. Go to https://www.api-football.com/documentation-v3 to learn how to get your API application key.\"}; 2026-1)"
   },
   {
    "source": "OpenLigaDB",
@@ -19,7 +19,7 @@
   {
    "source": "ESPN",
    "ok": true,
-   "detail": "145 upcoming fixtures; 3 of 36 overdue settled (1 by fuzzy names); 21/21 days read; names to alias: De Graafschap | London City Lionesses | ES Thaon | HSV Hoek | Mancunian Unity"
+   "detail": "207 upcoming fixtures; 0 of 33 overdue settled (0 by fuzzy names); 22/22 days read; names to alias: De Graafschap | London City Lionesses | ES Thaon | HSV Hoek | Mancunian Unity"
   },
   {
    "source": "openfootball",
@@ -39,7 +39,7 @@
   {
    "source": "Google News RSS",
    "ok": true,
-   "detail": "1 teams fetched, 0 failed"
+   "detail": "179 teams fetched, 0 failed"
   }
  ],
  "unmatchedListed": [
