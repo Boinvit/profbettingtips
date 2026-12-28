@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-28T01:41:34.505Z",
+ "updated": "2026-12-28T09:43:07.576Z",
  "health": [
   {
    "source": "football-data.org",
    "ok": true,
-   "detail": "19 results, 87 fixtures"
+   "detail": "1 results, 20 fixtures"
   },
   {
    "source": "API-Football",
@@ -19,7 +19,7 @@
   {
    "source": "ESPN",
    "ok": true,
-   "detail": "212 upcoming fixtures; 0 of 30 overdue settled (0 by fuzzy names); 22/22 days read; names to alias: London City Lionesses | ES Thaon | Mancunian Unity"
+   "detail": "210 upcoming fixtures; 0 of 30 overdue settled (0 by fuzzy names); 22/22 days read; names to alias: London City Lionesses | ES Thaon | Mancunian Unity"
   },
   {
    "source": "openfootball",
@@ -39,7 +39,7 @@
   {
    "source": "Google News RSS",
    "ok": true,
-   "detail": "10 teams fetched, 0 failed"
+   "detail": "167 teams fetched, 12 failed"
   }
  ],
  "unmatchedListed": [
