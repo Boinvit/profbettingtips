@@ -1,15 +1,10 @@
 {
- "updated": "2026-12-28T01:00:06.207Z",
+ "updated": "2026-12-28T01:41:34.505Z",
  "health": [
-  {
-   "source": "football-data.co.uk",
-   "ok": true,
-   "detail": "40 files ok, 0 failed; 5861 results, 121 fixtures"
-  },
   {
    "source": "football-data.org",
    "ok": true,
-   "detail": "23 results, 83 fixtures"
+   "detail": "19 results, 87 fixtures"
   },
   {
    "source": "API-Football",
@@ -29,17 +24,12 @@
   {
    "source": "openfootball",
    "ok": true,
-   "detail": "164 results, 44 fixtures next 14d (failed: E0: HTTP 503; I1: HTTP 503)"
+   "detail": "274 results, 104 fixtures next 14d"
   },
   {
-   "source": "The Odds API",
+   "source": "Run mode",
    "ok": true,
-   "detail": "8 events fetched, 8 with 1X2 odds"
-  },
-  {
-   "source": "ClubElo",
-   "ok": false,
-   "detail": "fetch failed"
+   "detail": "results-only: football-data.co.uk, The Odds API and ClubElo skipped this run"
   },
   {
    "source": "SportPesa",
@@ -49,7 +39,7 @@
   {
    "source": "Google News RSS",
    "ok": true,
-   "detail": "157 teams fetched, 13 failed"
+   "detail": "10 teams fetched, 0 failed"
   }
  ],
  "unmatchedListed": [
