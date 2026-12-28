@@ -1,15 +1,20 @@
 {
- "updated": "2026-12-27T21:25:40.922Z",
+ "updated": "2026-12-28T01:00:06.207Z",
  "health": [
+  {
+   "source": "football-data.co.uk",
+   "ok": true,
+   "detail": "40 files ok, 0 failed; 5861 results, 121 fixtures"
+  },
   {
    "source": "football-data.org",
    "ok": true,
-   "detail": "23 results, 81 fixtures"
+   "detail": "23 results, 83 fixtures"
   },
   {
    "source": "API-Football",
    "ok": false,
-   "detail": "0 results, 0 fixtures (issues: 2026-12-26: {\"token\":\"Error/Missing application key. Go to https://www.api-football.com/documentation-v3 to learn how to get your API application key.\"}; 2026-1)"
+   "detail": "0 results, 0 fixtures (issues: 2026-12-27: {\"token\":\"Error/Missing application key. Go to https://www.api-football.com/documentation-v3 to learn how to get your API application key.\"}; 2026-1)"
   },
   {
    "source": "OpenLigaDB",
@@ -19,17 +24,22 @@
   {
    "source": "ESPN",
    "ok": true,
-   "detail": "186 upcoming fixtures; 3 of 33 overdue settled (1 by fuzzy names); 21/21 days read; names to alias: London City Lionesses | ES Thaon | Mancunian Unity | Sint-Truidense"
+   "detail": "212 upcoming fixtures; 0 of 30 overdue settled (0 by fuzzy names); 22/22 days read; names to alias: London City Lionesses | ES Thaon | Mancunian Unity"
   },
   {
    "source": "openfootball",
    "ok": true,
-   "detail": "274 results, 104 fixtures next 14d"
+   "detail": "164 results, 44 fixtures next 14d (failed: E0: HTTP 503; I1: HTTP 503)"
   },
   {
-   "source": "Run mode",
+   "source": "The Odds API",
    "ok": true,
-   "detail": "results-only: football-data.co.uk, The Odds API and ClubElo skipped this run"
+   "detail": "8 events fetched, 8 with 1X2 odds"
+  },
+  {
+   "source": "ClubElo",
+   "ok": false,
+   "detail": "fetch failed"
   },
   {
    "source": "SportPesa",
@@ -39,7 +49,7 @@
   {
    "source": "Google News RSS",
    "ok": true,
-   "detail": "17 teams fetched, 0 failed"
+   "detail": "157 teams fetched, 13 failed"
   }
  ],
  "unmatchedListed": [
