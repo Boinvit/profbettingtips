@@ -10,32 +10,8 @@
   "temp": 1,
   "wOdds": 0.9749
  },
- "tunedOn": 91898,
+ "tunedOn": 91960,
  "history": [
-  {
-   "at": "2026-10-31T12:52:33.488Z",
-   "n": 88966,
-   "adopted": false,
-   "v": 3,
-   "logloss": [
-    1.0139,
-    1.0139
-   ],
-   "acc": [
-    0.4944,
-    0.4944
-   ],
-   "params": {
-    "k": 17.375,
-    "homeAdv": 77.5,
-    "eloScale": 654.1667,
-    "wAD": 0.25,
-    "adAlpha": 0.0587,
-    "drawBoost": 0.1,
-    "temp": 1,
-    "wOdds": 0.9749
-   }
-  },
   {
    "at": "2026-10-31T18:23:37.047Z",
    "n": 89063,
@@ -1451,6 +1427,30 @@
     "temp": 1,
     "wOdds": 0.9749
    }
+  },
+  {
+   "at": "2026-12-29T23:30:52.945Z",
+   "n": 91960,
+   "adopted": false,
+   "v": 3,
+   "logloss": [
+    1.0135,
+    1.0135
+   ],
+   "acc": [
+    0.4951,
+    0.4951
+   ],
+   "params": {
+    "k": 17.375,
+    "homeAdv": 77.5,
+    "eloScale": 654.1667,
+    "wAD": 0.25,
+    "adAlpha": 0.0587,
+    "drawBoost": 0.1,
+    "temp": 1,
+    "wOdds": 0.9749
+   }
   }
  ],
  "top": [
@@ -1480,7 +1480,7 @@
   },
   {
    "team": "Benfica",
-   "elo": 1886,
+   "elo": 1895,
    "att": 2.18,
    "def": 0.77
   },
@@ -1491,16 +1491,16 @@
    "def": 0.75
   },
   {
-   "team": "Sp Lisbon",
-   "elo": 1875,
-   "att": 1.69,
-   "def": 0.72
-  },
-  {
    "team": "Celtic",
    "elo": 1867,
    "att": 1.59,
    "def": 0.71
+  },
+  {
+   "team": "Sp Lisbon",
+   "elo": 1865,
+   "att": 1.63,
+   "def": 0.81
   },
   {
    "team": "Galatasaray",
@@ -1545,16 +1545,16 @@
    "def": 0.66
   },
   {
-   "team": "Man City",
-   "elo": 1819,
-   "att": 1.58,
-   "def": 0.88
-  },
-  {
    "team": "Zenit",
    "elo": 1818,
    "att": 1.57,
    "def": 0.53
+  },
+  {
+   "team": "Man City",
+   "elo": 1815,
+   "att": 1.49,
+   "def": 0.83
   },
   {
    "team": "Bodo/Glimt",
@@ -1605,6 +1605,6 @@
    "def": 0.67
   }
  ],
- "matches": 91911,
- "updated": "2026-12-29T19:53:56.132Z"
+ "matches": 91960,
+ "updated": "2026-12-29T23:30:52.945Z"
 }

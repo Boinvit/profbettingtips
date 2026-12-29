@@ -1,10 +1,15 @@
 {
- "updated": "2026-12-29T19:53:56.132Z",
+ "updated": "2026-12-29T23:30:52.945Z",
  "health": [
+  {
+   "source": "football-data.co.uk",
+   "ok": true,
+   "detail": "40 files ok, 0 failed; 5954 results, 83 fixtures"
+  },
   {
    "source": "football-data.org",
    "ok": true,
-   "detail": "26 results, 75 fixtures"
+   "detail": "43 results, 71 fixtures"
   },
   {
    "source": "API-Football",
@@ -19,17 +24,22 @@
   {
    "source": "ESPN",
    "ok": true,
-   "detail": "166 upcoming fixtures; 0 of 17 overdue settled (0 by fuzzy names); 21/21 days read; names to alias: London City Lionesses | ES Thaon"
+   "detail": "161 upcoming fixtures; 41 of 61 overdue settled (17 by fuzzy names); 21/21 days read; names to alias: London City Lionesses | ES Thaon | Atlético CP"
   },
   {
    "source": "openfootball",
    "ok": true,
-   "detail": "274 results, 91 fixtures next 14d"
+   "detail": "274 results, 89 fixtures next 14d"
   },
   {
-   "source": "Run mode",
+   "source": "The Odds API",
    "ok": true,
-   "detail": "results-only: football-data.co.uk, The Odds API and ClubElo skipped this run"
+   "detail": "8 events fetched, 8 with 1X2 odds"
+  },
+  {
+   "source": "ClubElo",
+   "ok": false,
+   "detail": "fetch failed"
   },
   {
    "source": "SportPesa",
@@ -39,7 +49,7 @@
   {
    "source": "Google News RSS",
    "ok": true,
-   "detail": "4 teams fetched, 0 failed"
+   "detail": "130 teams fetched, 0 failed"
   }
  ],
  "unmatchedListed": [
