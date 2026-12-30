@@ -1492,8 +1492,8 @@
   },
   {
    "team": "Celtic",
-   "elo": 1867,
-   "att": 1.59,
+   "elo": 1871,
+   "att": 1.57,
    "def": 0.71
   },
   {
@@ -1501,6 +1501,12 @@
    "elo": 1865,
    "att": 1.63,
    "def": 0.81
+  },
+  {
+   "team": "Rangers",
+   "elo": 1859,
+   "att": 1.62,
+   "def": 0.72
   },
   {
    "team": "Galatasaray",
@@ -1515,12 +1521,6 @@
    "def": 1.2
   },
   {
-   "team": "Rangers",
-   "elo": 1856,
-   "att": 1.6,
-   "def": 0.77
-  },
-  {
    "team": "St. Gilloise",
    "elo": 1853,
    "att": 1.56,
@@ -1528,9 +1528,9 @@
   },
   {
    "team": "Arsenal",
-   "elo": 1840,
+   "elo": 1843,
    "att": 1.41,
-   "def": 0.84
+   "def": 0.83
   },
   {
    "team": "Olympiakos",
@@ -1599,12 +1599,12 @@
    "def": 0.8
   },
   {
-   "team": "Milan",
-   "elo": 1782,
-   "att": 1.2,
-   "def": 0.67
+   "team": "Liverpool",
+   "elo": 1789,
+   "att": 1.41,
+   "def": 0.88
   }
  ],
- "matches": 91961,
- "updated": "2026-12-30T21:17:52.139Z"
+ "matches": 91975,
+ "updated": "2026-12-30T22:28:22.136Z"
 }

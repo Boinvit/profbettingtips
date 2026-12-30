@@ -1,15 +1,10 @@
 {
- "updated": "2026-12-30T21:17:52.139Z",
+ "updated": "2026-12-30T22:28:22.136Z",
  "health": [
-  {
-   "source": "football-data.co.uk",
-   "ok": true,
-   "detail": "40 files ok, 0 failed; 5954 results, 83 fixtures"
-  },
   {
    "source": "football-data.org",
    "ok": true,
-   "detail": "24 results, 72 fixtures"
+   "detail": "32 results, 72 fixtures"
   },
   {
    "source": "API-Football",
@@ -24,7 +19,7 @@
   {
    "source": "ESPN",
    "ok": true,
-   "detail": "158 upcoming fixtures; 1 of 20 overdue settled (0 by fuzzy names); 21/21 days read; names to alias: Cruz Azul Hidalgo | Venados FC | London City Lionesses | ES Thaon | Dorados de Sinaloa"
+   "detail": "158 upcoming fixtures; 11 of 30 overdue settled (0 by fuzzy names); 21/21 days read; names to alias: Cruz Azul Hidalgo | Venados FC | London City Lionesses | ES Thaon | Dorados de Sinaloa | Pafos"
   },
   {
    "source": "openfootball",
@@ -32,14 +27,9 @@
    "detail": "274 results, 82 fixtures next 14d"
   },
   {
-   "source": "The Odds API",
+   "source": "Run mode",
    "ok": true,
-   "detail": "22 events fetched, 8 with 1X2 odds"
-  },
-  {
-   "source": "ClubElo",
-   "ok": false,
-   "detail": "fetch failed"
+   "detail": "results-only: football-data.co.uk, The Odds API and ClubElo skipped this run"
   },
   {
    "source": "SportPesa",
@@ -49,7 +39,7 @@
   {
    "source": "Google News RSS",
    "ok": true,
-   "detail": "154 teams fetched, 12 failed"
+   "detail": "50 teams fetched, 7 failed"
   }
  ],
  "unmatchedListed": [
