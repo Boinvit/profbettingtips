@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-31T23:54:55.399Z",
+ "updated": "2027-01-01T06:42:34.071Z",
  "health": [
   {
    "source": "football-data.org",
    "ok": true,
-   "detail": "28 results, 75 fixtures"
+   "detail": "25 results, 78 fixtures"
   },
   {
    "source": "API-Football",
    "ok": false,
-   "detail": "0 results, 0 fixtures (issues: 2026-12-30: {\"token\":\"Error/Missing application key. Go to https://www.api-football.com/documentation-v3 to learn how to get your API application key.\"}; 2026-1)"
+   "detail": "0 results, 0 fixtures (issues: 2026-12-31: {\"token\":\"Error/Missing application key. Go to https://www.api-football.com/documentation-v3 to learn how to get your API application key.\"}; 2027-0)"
   },
   {
    "source": "OpenLigaDB",
@@ -19,7 +19,7 @@
   {
    "source": "ESPN",
    "ok": true,
-   "detail": "168 upcoming fixtures; 0 of 15 overdue settled (0 by fuzzy names); 19/19 days read; names to alias: Cruz Azul Hidalgo | Venados FC | London City Lionesses | ES Thaon | Dorados de Sinaloa"
+   "detail": "177 upcoming fixtures; 0 of 15 overdue settled (0 by fuzzy names); 20/20 days read; names to alias: Cruz Azul Hidalgo | Venados FC | London City Lionesses | ES Thaon | Dorados de Sinaloa"
   },
   {
    "source": "openfootball",
@@ -39,7 +39,7 @@
   {
    "source": "Google News RSS",
    "ok": true,
-   "detail": "167 teams fetched, 0 failed"
+   "detail": "251 teams fetched, 7 failed"
   }
  ],
  "unmatchedListed": [
