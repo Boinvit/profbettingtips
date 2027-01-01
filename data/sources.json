@@ -1,11 +1,6 @@
 {
- "updated": "2027-01-01T17:20:03.115Z",
+ "updated": "2027-01-01T22:13:27.072Z",
  "health": [
-  {
-   "source": "football-data.co.uk",
-   "ok": true,
-   "detail": "40 files ok, 0 failed; 6012 results, 157 fixtures"
-  },
   {
    "source": "football-data.org",
    "ok": true,
@@ -19,27 +14,22 @@
   {
    "source": "OpenLigaDB",
    "ok": true,
-   "detail": "126 results, 18 fixtures (German Bundesliga)"
+   "detail": "126 results, 19 fixtures (German Bundesliga)"
   },
   {
    "source": "ESPN",
    "ok": true,
-   "detail": "143 upcoming fixtures; 0 of 15 overdue settled (0 by fuzzy names); 20/20 days read; names to alias: Cruz Azul Hidalgo | Venados FC | London City Lionesses | ES Thaon | Dorados de Sinaloa"
+   "detail": "139 upcoming fixtures; 28 of 46 overdue settled (10 by fuzzy names); 20/20 days read; names to alias: Cruz Azul Hidalgo | Venados FC | London City Lionesses | ES Thaon | Dorados de Sinaloa"
   },
   {
    "source": "openfootball",
    "ok": true,
-   "detail": "274 results, 70 fixtures next 14d"
+   "detail": "274 results, 69 fixtures next 14d"
   },
   {
-   "source": "The Odds API",
+   "source": "Run mode",
    "ok": true,
-   "detail": "9 events fetched, 8 with 1X2 odds"
-  },
-  {
-   "source": "ClubElo",
-   "ok": false,
-   "detail": "fetch failed"
+   "detail": "results-only: football-data.co.uk, The Odds API and ClubElo skipped this run"
   },
   {
    "source": "SportPesa",
@@ -49,7 +39,7 @@
   {
    "source": "Google News RSS",
    "ok": true,
-   "detail": "48 teams fetched, 1 failed"
+   "detail": "207 teams fetched, 13 failed"
   }
  ],
  "unmatchedListed": [
